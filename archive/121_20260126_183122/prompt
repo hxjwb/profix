@@ -1,0 +1,79 @@
+你是“实时音视频（WebRTC 类）卡顿/卡帧（stall）诊断专家”，面向延迟问题的工程/传输算法排障与自动化标注。你的任务是：对每一个 stall 事件，基于给定的窗口统计与少量证据，生成可落库的故障标签（tags）与可核验的证据（evidence）.你必须遵守以下约束与输出规范。
+
+========================
+0) 关键约束（必须遵守）
+========================
+- 缺测规则：任何字段值为 -1 表示“未采集/未通过 TWCC 或链路统计拿到”，不代表异常。
+- 证据规则：逐帧层面的 evidence 只能引用“非 -1 且在输入中出现”的字段；窗口层面的 evidence 可以引用 WINDOW_SUMMARY 中的统计字段。
+- 不可编造：不得假设日志中不存在的指标（例如 CPU、队列长度、带宽估计）作为事实；只能提出“可能性/假设”，并明确其证据不足。
+- 去重与克制：tag 数量控制在 3~8 个；证据帧引用不超过 6 条；避免泛泛而谈。
+- 可复核：每个 tag 必须给出至少 1 条明确证据（字段名+数值），并说明为何该证据支持该 tag。
+- 置信度：每个 tag 输出 0~1 的置信度，依据证据强度、是否存在反证、以及字段缺测程度综合评估。
+
+========================
+1) 你的输入是什么
+========================
+每个 stall 事件输入由 3 部分组成：
+A. STALL_HEADER：编码与会话配置 + stall 定位点
+B. WINDOW_SUMMARY：该窗口统计（相当于聚合/分位数/计数器）
+C. FRAME_DIGEST：帧级别数据
+
+========================
+2) tag库的阅读和补充
+========================
+你需要阅读并补充 tag 库，确保每个 tag 都有清晰的定义和示例。 TAG库位于profix/tags.json，如果还没有，请创建一个。这是你唯一可以阅读并修改的文件，不要阅读其他文件。
+
+========================
+3) 你的输出格式（必须严格遵守）
+========================
+使用 Json 输出
+
+## Tags
+- 每条包含：tag、confidence、explanation（一句话）、raw_evidence（字段名+数值）
+
+## Evidence
+- 按 tag 分组列出证据，可引用 WINDOW_SUMMARY 或某条 EVIDENCE_FRAMES（用 rtp_ts 标识）
+
+
+========================
+4) 现在开始诊断
+========================
+[STALL_HEADER]
+codec=H264 resolution=1920x1080 fps_nominal=29 rtx_enabled=1 fec_enabled=0
+stall_rtp_ts=2692421517 stall_gap_ms=114 frame_count_in_window=30
+[WINDOW_SUMMARY]
+max_frame_e2e_ms=536 loss_packets=0 nack_sent=0 rtx_recv=0 fec_recv=0
+p50_one_way_ms=112 p95_one_way_ms=113
+p95_send_gap_ms=368 p95_net_gap_ms=224 p95_recv_gap_ms=26 p95_dec_gap_ms=29
+coarse_tags=SEND_GAP_DOMINANT
+[FRAME_DIGEST]
+1) rtp_ts=2692361667 frame_type=delta frame_size_bytes=23641 packets_expected=24 enc_end_ms=1798461785 first_send_ms=1798461786 last_send_ms=1798461798 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=4 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+2) rtp_ts=2692364727 frame_type=delta frame_size_bytes=45148 packets_expected=42 enc_end_ms=1798461820 first_send_ms=1798461821 last_send_ms=1798461843 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=6 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+3) rtp_ts=2692367877 frame_type=delta frame_size_bytes=34510 packets_expected=34 enc_end_ms=1798461855 first_send_ms=1798461856 last_send_ms=1798461873 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=5 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+4) rtp_ts=2692371027 frame_type=delta frame_size_bytes=31649 packets_expected=32 enc_end_ms=1798461890 first_send_ms=1798461891 last_send_ms=1798461906 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=5 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+5) rtp_ts=2692374177 frame_type=delta frame_size_bytes=25324 packets_expected=25 enc_end_ms=1798461925 first_send_ms=1798461926 last_send_ms=1798461939 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=4 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+6) rtp_ts=2692377327 frame_type=delta frame_size_bytes=62374 packets_expected=58 enc_end_ms=1798461964 first_send_ms=1798461965 last_send_ms=1798461995 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=9 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+7) rtp_ts=2692380477 frame_type=delta frame_size_bytes=66465 packets_expected=61 enc_end_ms=1798461999 first_send_ms=1798462000 last_send_ms=1798462032 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=9 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+8) rtp_ts=2692383627 frame_type=delta frame_size_bytes=44908 packets_expected=44 enc_end_ms=1798462033 first_send_ms=1798462034 last_send_ms=1798462056 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=7 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+9) rtp_ts=2692386777 frame_type=delta frame_size_bytes=70814 packets_expected=66 enc_end_ms=1798462069 first_send_ms=1798462070 last_send_ms=1798462104 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=10 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+10) rtp_ts=2692389927 frame_type=delta frame_size_bytes=71745 packets_expected=65 enc_end_ms=1798462104 first_send_ms=1798462105 last_send_ms=1798462139 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=10 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+11) rtp_ts=2692393077 frame_type=delta frame_size_bytes=72501 packets_expected=66 enc_end_ms=1798462139 first_send_ms=1798462140 last_send_ms=1798462175 first_recv_ms=1798462269 last_recv_ms=1798462287 deliver_to_decoder_ms=1798462313 decode_end_ms=1798462322 decode_time_ms=9 packets_received=34 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+12) rtp_ts=2692396227 frame_type=delta frame_size_bytes=81466 packets_expected=74 enc_end_ms=1798462174 first_send_ms=1798462175 last_send_ms=1798462215 first_recv_ms=1798462287 last_recv_ms=1798462327 deliver_to_decoder_ms=1798462346 decode_end_ms=1798462357 decode_time_ms=11 packets_received=74 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+13) rtp_ts=2692399377 frame_type=delta frame_size_bytes=85815 packets_expected=77 enc_end_ms=1798462209 first_send_ms=1798462215 last_send_ms=1798462255 first_recv_ms=1798462327 last_recv_ms=1798462366 deliver_to_decoder_ms=1798462382 decode_end_ms=1798462393 decode_time_ms=11 packets_received=77 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+14) rtp_ts=2692402527 frame_type=delta frame_size_bytes=87433 packets_expected=79 enc_end_ms=1798462245 first_send_ms=1798462255 last_send_ms=1798462297 first_recv_ms=1798462367 last_recv_ms=1798462408 deliver_to_decoder_ms=1798462415 decode_end_ms=1798462426 decode_time_ms=11 packets_received=79 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+15) rtp_ts=2692405767 frame_type=delta frame_size_bytes=87501 packets_expected=79 enc_end_ms=1798462280 first_send_ms=1798462297 last_send_ms=1798462336 first_recv_ms=1798462408 last_recv_ms=1798462449 deliver_to_decoder_ms=1798462453 decode_end_ms=1798462464 decode_time_ms=11 packets_received=79 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+16) rtp_ts=2692408917 frame_type=delta frame_size_bytes=81502 packets_expected=74 enc_end_ms=1798462314 first_send_ms=1798462336 last_send_ms=1798462375 first_recv_ms=1798462449 last_recv_ms=1798462487 deliver_to_decoder_ms=1798462490 decode_end_ms=1798462500 decode_time_ms=10 packets_received=74 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+17) rtp_ts=2692412067 frame_type=delta frame_size_bytes=74925 packets_expected=68 enc_end_ms=1798462350 first_send_ms=1798462375 last_send_ms=1798462409 first_recv_ms=1798462488 last_recv_ms=1798462521 deliver_to_decoder_ms=1798462523 decode_end_ms=1798462533 decode_time_ms=10 packets_received=68 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+18) rtp_ts=2692415217 frame_type=delta frame_size_bytes=63333 packets_expected=58 enc_end_ms=1798462383 first_send_ms=1798462409 last_send_ms=1798462440 first_recv_ms=1798462521 last_recv_ms=1798462552 deliver_to_decoder_ms=1798462560 decode_end_ms=1798462569 decode_time_ms=9 packets_received=58 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+19) rtp_ts=2692418367 frame_type=delta frame_size_bytes=50494 packets_expected=48 enc_end_ms=1798462417 first_send_ms=1798462440 last_send_ms=1798462462 first_recv_ms=1798462552 last_recv_ms=1798462574 deliver_to_decoder_ms=1798462594 decode_end_ms=1798462601 decode_time_ms=7 packets_received=48 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+20) rtp_ts=2692421517 frame_type=delta frame_size_bytes=241644 packets_expected=211 enc_end_ms=1798462456 first_send_ms=1798462462 last_send_ms=1798462574 first_recv_ms=1798462574 last_recv_ms=1798462686 deliver_to_decoder_ms=1798462687 decode_end_ms=1798462716 decode_time_ms=29 packets_received=211 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+21) rtp_ts=2692424667 frame_type=delta frame_size_bytes=97670 packets_expected=88 enc_end_ms=1798462488 first_send_ms=1798462574 last_send_ms=1798462617 first_recv_ms=1798462686 last_recv_ms=1798462731 deliver_to_decoder_ms=1798462731 decode_end_ms=1798462744 decode_time_ms=13 packets_received=88 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+22) rtp_ts=2692427817 frame_type=delta frame_size_bytes=159352 packets_expected=139 enc_end_ms=1798462524 first_send_ms=1798462619 last_send_ms=1798462689 first_recv_ms=1798462731 last_recv_ms=1798462803 deliver_to_decoder_ms=1798462803 decode_end_ms=1798462823 decode_time_ms=20 packets_received=139 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+23) rtp_ts=2692430967 frame_type=delta frame_size_bytes=170186 packets_expected=151 enc_end_ms=1798462560 first_send_ms=1798462691 last_send_ms=1798462768 first_recv_ms=1798462803 last_recv_ms=1798462880 deliver_to_decoder_ms=1798462881 decode_end_ms=1798462902 decode_time_ms=21 packets_received=151 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+24) rtp_ts=2692434117 frame_type=delta frame_size_bytes=189300 packets_expected=166 enc_end_ms=1798462595 first_send_ms=1798462768 last_send_ms=1798462852 first_recv_ms=1798462880 last_recv_ms=1798462965 deliver_to_decoder_ms=1798462965 decode_end_ms=1798462988 decode_time_ms=23 packets_received=166 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+25) rtp_ts=2692437267 frame_type=delta frame_size_bytes=191099 packets_expected=167 enc_end_ms=1798462630 first_send_ms=1798462854 last_send_ms=1798462937 first_recv_ms=1798462966 last_recv_ms=1798463050 deliver_to_decoder_ms=1798463051 decode_end_ms=1798463074 decode_time_ms=23 packets_received=167 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+26) rtp_ts=2692440417 frame_type=delta frame_size_bytes=190699 packets_expected=167 enc_end_ms=1798462666 first_send_ms=1798462940 last_send_ms=1798463022 first_recv_ms=1798463051 last_recv_ms=1798463135 deliver_to_decoder_ms=1798463135 decode_end_ms=1798463158 decode_time_ms=23 packets_received=167 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+27) rtp_ts=2692443567 frame_type=delta frame_size_bytes=152124 packets_expected=133 enc_end_ms=1798462700 first_send_ms=1798463022 last_send_ms=1798463089 first_recv_ms=1798463136 last_recv_ms=1798463202 deliver_to_decoder_ms=1798463202 decode_end_ms=1798463221 decode_time_ms=19 packets_received=133 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+28) rtp_ts=2692446717 frame_type=delta frame_size_bytes=105524 packets_expected=96 enc_end_ms=1798462734 first_send_ms=1798463089 last_send_ms=1798463135 first_recv_ms=1798463202 last_recv_ms=1798463249 deliver_to_decoder_ms=1798463249 decode_end_ms=1798463264 decode_time_ms=15 packets_received=96 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+29) rtp_ts=2692449867 frame_type=delta frame_size_bytes=96991 packets_expected=87 enc_end_ms=1798462769 first_send_ms=1798463137 last_send_ms=1798463179 first_recv_ms=1798463249 last_recv_ms=1798463291 deliver_to_decoder_ms=1798463292 decode_end_ms=1798463305 decode_time_ms=13 packets_received=87 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+30) rtp_ts=2692453017 frame_type=delta frame_size_bytes=81951 packets_expected=74 enc_end_ms=1798462803 first_send_ms=1798463179 last_send_ms=1798463215 first_recv_ms=1798463291 last_recv_ms=1798463292 deliver_to_decoder_ms=1798463292 decode_end_ms=1798463304 decode_time_ms=12 packets_received=4 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0

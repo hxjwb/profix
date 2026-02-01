@@ -1,0 +1,383 @@
+Time sync: 959 ms
+--------------------------------------------------
+RTP TS: 1554164409, Frame Size: 6117, Encode 6, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554167559, Frame Size: 1925, Encode 5, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554170709, Frame Size: 3320, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554173859, Frame Size: 2107, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554173859 has retransmissions.
+LRIF 33.33%
+RTP TS: 1554177009, Frame Size: 2145, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554180159, Frame Size: 4816, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554183219, Frame Size: 5139, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554183219 has retransmissions.
+LRIF 14.29%
+RTP TS: 1554186369, Frame Size: 5866, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554189519, Frame Size: 9895, Encode 4, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554189519 has retransmissions.
+LRIF 14.29%
+RTP TS: 1554192669, Frame Size: 9477, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554195819, Frame Size: 10933, Encode 4, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554195819 has retransmissions.
+LRIF 7.14%
+RTP TS: 1554198969, Frame Size: 10997, Encode 4, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554198969 has retransmissions.
+LRIF 28.57%
+RTP TS: 1554202119, Frame Size: 10708, Encode 4, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554202119 has retransmissions.
+LRIF 7.14%
+RTP TS: 1554205269, Frame Size: 10053, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554208419, Frame Size: 9881, Encode 4, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554208419 has retransmissions.
+LRIF 16.67%
+RTP TS: 1554211569, Frame Size: 7942, Encode 4, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554211569 has retransmissions.
+LRIF 11.11%
+RTP TS: 1554214719, Frame Size: 5518, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554217869, Frame Size: 3610, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554221019, Frame Size: 4437, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554221019 has retransmissions.
+LRIF 16.67%
+RTP TS: 1554224169, Frame Size: 3986, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554224169 has retransmissions.
+LRIF 20.00%
+RTP TS: 1554227319, Frame Size: 4274, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554230469, Frame Size: 3392, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554233619, Frame Size: 2590, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554236769, Frame Size: 2495, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554239919, Frame Size: 3201, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554243069, Frame Size: 3301, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554246219, Frame Size: 3961, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554246219 has retransmissions.
+LRIF 20.00%
+RTP TS: 1554249369, Frame Size: 4540, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554249369 has retransmissions.
+LRIF 16.67%
+RTP TS: 1554252519, Frame Size: 5165, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554252519 has retransmissions.
+LRIF 12.50%
+RTP TS: 1554255759, Frame Size: 5557, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554255759 has retransmissions.
+LRIF 12.50%
+RTP TS: 1554258909, Frame Size: 5835, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554258909 has retransmissions.
+LRIF 14.29%
+RTP TS: 1554262059, Frame Size: 6326, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554262059 has retransmissions.
+LRIF 11.11%
+RTP TS: 1554265209, Frame Size: 6282, Encode 4, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554265209 has retransmissions.
+LRIF 11.11%
+RTP TS: 1554268359, Frame Size: 6255, Encode 4, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554268359 has retransmissions.
+LRIF 25.00%
+RTP TS: 1554271509, Frame Size: 5963, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554271509 has retransmissions.
+LRIF 12.50%
+RTP TS: 1554274659, Frame Size: 5243, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554277809, Frame Size: 5861, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554277809 has retransmissions.
+LRIF 12.50%
+RTP TS: 1554280959, Frame Size: 5298, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554284109, Frame Size: 2732, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554284109 has retransmissions.
+LRIF 33.33%
+RTP TS: 1554287259, Frame Size: 2998, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554287259 has retransmissions.
+LRIF 25.00%
+RTP TS: 1554290409, Frame Size: 3213, Encode 2, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554293559, Frame Size: 2600, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554296709, Frame Size: 3178, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554296709 has retransmissions.
+LRIF 25.00%
+RTP TS: 1554299859, Frame Size: 2497, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554299859 has retransmissions.
+LRIF 33.33%
+RTP TS: 1554303009, Frame Size: 2310, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554306249, Frame Size: 3600, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554306249 has retransmissions.
+LRIF 20.00%
+RTP TS: 1554309399, Frame Size: 3976, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554312549, Frame Size: 4079, Encode 2, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554312549 has retransmissions.
+LRIF 16.67%
+RTP TS: 1554315699, Frame Size: 3870, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554318849, Frame Size: 3631, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554321999, Frame Size: 3129, Encode 2, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554325149, Frame Size: 3041, Encode 2, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554328299, Frame Size: 2903, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554331449, Frame Size: 2741, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554334599, Frame Size: 2773, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554337839, Frame Size: 2494, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554337839 has retransmissions.
+LRIF 33.33%
+RTP TS: 1554340989, Frame Size: 2057, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554344139, Frame Size: 1310, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554347379, Frame Size: 1759, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554347379 has retransmissions.
+LRIF 50.00%
+RTP TS: 1554350529, Frame Size: 1696, Encode 2, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554353679, Frame Size: 2429, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554353679 has retransmissions.
+LRIF 66.67%
+RTP TS: 1554356829, Frame Size: 3103, Encode 3, Net None, Wait None, Decode None E2E None 
+Frame with RTP timestamp 1554356829 has retransmissions.
+LRIF 25.00%
+RTP TS: 1554359979, Frame Size: 3320, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554363129, Frame Size: 3244, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554366279, Frame Size: 3538, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554369429, Frame Size: 2871, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554372579, Frame Size: 2275, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554375729, Frame Size: 2041, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554378879, Frame Size: 2398, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554382029, Frame Size: 2665, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554385269, Frame Size: 2745, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554388419, Frame Size: 3042, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554391569, Frame Size: 3085, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554394809, Frame Size: 2174, Encode 2, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554397959, Frame Size: 1708, Encode 2, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554401109, Frame Size: 1650, Encode 2, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554404349, Frame Size: 1491, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554407499, Frame Size: 1268, Encode 2, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554410649, Frame Size: 1129, Encode 2, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554413799, Frame Size: 1193, Encode 2, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554416949, Frame Size: 1116, Encode 2, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554420099, Frame Size: 1199, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554423249, Frame Size: 1405, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554426399, Frame Size: 2864, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554429549, Frame Size: 4639, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554432699, Frame Size: 2793, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554435939, Frame Size: 4088, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554439089, Frame Size: 2537, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554442239, Frame Size: 1729, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554445389, Frame Size: 2229, Encode 2, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554448539, Frame Size: 2189, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554451779, Frame Size: 2693, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554454929, Frame Size: 3806, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554458079, Frame Size: 5066, Encode 2, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554461229, Frame Size: 5612, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554464469, Frame Size: 5705, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554467619, Frame Size: 2713, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554470769, Frame Size: 2343, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554473919, Frame Size: 2647, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554477069, Frame Size: 2142, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554480219, Frame Size: 2268, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554483369, Frame Size: 4319, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554486519, Frame Size: 5729, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554489669, Frame Size: 2215, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554492819, Frame Size: 1456, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554496059, Frame Size: 2504, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554499209, Frame Size: 3227, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554502449, Frame Size: 5904, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554505599, Frame Size: 11253, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554508749, Frame Size: 15387, Encode 5, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554511899, Frame Size: 14686, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554515049, Frame Size: 11958, Encode 5, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554518199, Frame Size: 9033, Encode 5, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554521349, Frame Size: 8469, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554524589, Frame Size: 7178, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554527739, Frame Size: 5909, Encode 3, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554530889, Frame Size: 6199, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554534039, Frame Size: 13986, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554537279, Frame Size: 18888, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554540429, Frame Size: 20977, Encode 5, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554543579, Frame Size: 26345, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554546819, Frame Size: 35291, Encode 5, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554549969, Frame Size: 31893, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554553119, Frame Size: 37122, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554556269, Frame Size: 35676, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554559419, Frame Size: 36238, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554562569, Frame Size: 36284, Encode 4, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554565719, Frame Size: 37011, Encode 5, Net None, Wait None, Decode None E2E None 
+RTP TS: 1554568869, Frame Size: 41743, Encode 4, Net 19, Wait None, Decode None E2E None 
+RTP TS: 1554572109, Frame Size: 38941, Encode 4, Net 19, Wait None, Decode None E2E None 
+RTP TS: 1554575259, Frame Size: 38845, Encode 4, Net 18, Wait None, Decode None E2E None 
+RTP TS: 1554578499, Frame Size: 43641, Encode 5, Net 20, Wait None, Decode None E2E None 
+RTP TS: 1554581649, Frame Size: 40777, Encode 4, Net 20, Wait None, Decode None E2E None 
+RTP TS: 1554584799, Frame Size: 42317, Encode 4, Net 18, Wait None, Decode None E2E None 
+RTP TS: 1554588039, Frame Size: 47086, Encode 5, Net 22, Wait None, Decode None E2E None 
+RTP TS: 1554591189, Frame Size: 41758, Encode 4, Net 20, Wait None, Decode None E2E None 
+RTP TS: 1554594339, Frame Size: 44537, Encode 3, Net 20, Wait None, Decode None E2E None 
+RTP TS: 1554597489, Frame Size: 53897, Encode 4, Net 25, Wait None, Decode None E2E None 
+RTP TS: 1554600729, Frame Size: 56334, Encode 5, Net 25, Wait None, Decode None E2E None 
+RTP TS: 1554603879, Frame Size: 54862, Encode 5, Net 25, Wait None, Decode None E2E None 
+RTP TS: 1554607119, Frame Size: 45798, Encode 5, Net 21, Wait None, Decode None E2E None 
+RTP TS: 1554610269, Frame Size: 48160, Encode 4, Net 22, Wait None, Decode None E2E None 
+RTP TS: 1554613509, Frame Size: 52378, Encode 5, Net 22, Wait None, Decode None E2E None 
+RTP TS: 1554616659, Frame Size: 46154, Encode 5, Net 20, Wait None, Decode None E2E None 
+RTP TS: 1554619809, Frame Size: 47940, Encode 5, Net 22, Wait None, Decode None E2E None 
+RTP TS: 1554623049, Frame Size: 46565, Encode 3, Net 21, Wait None, Decode None E2E None 
+RTP TS: 1554626199, Frame Size: 43285, Encode 5, Net 20, Wait None, Decode None E2E None 
+RTP TS: 1554629349, Frame Size: 40802, Encode 4, Net 19, Wait None, Decode None E2E None 
+RTP TS: 1554632499, Frame Size: 34708, Encode 4, Net 16, Wait None, Decode None E2E None 
+RTP TS: 1554635739, Frame Size: 37625, Encode 4, Net 17, Wait None, Decode None E2E None 
+RTP TS: 1554638889, Frame Size: 40949, Encode 4, Net 20, Wait None, Decode None E2E None 
+RTP TS: 1554642039, Frame Size: 34599, Encode 4, Net 15, Wait None, Decode None E2E None 
+RTP TS: 1554645189, Frame Size: 39537, Encode 4, Net 21, Wait None, Decode None E2E None 
+RTP TS: 1554648339, Frame Size: 31803, Encode 4, Net 15, Wait None, Decode None E2E None 
+RTP TS: 1554651579, Frame Size: 60907, Encode 8, Net 26, Wait None, Decode None E2E None 
+RTP TS: 1554654729, Frame Size: 55981, Encode 8, Net 25, Wait None, Decode None E2E None 
+RTP TS: 1554657879, Frame Size: 35654, Encode 8, Net 15, Wait None, Decode None E2E None 
+RTP TS: 1554661029, Frame Size: 42998, Encode 8, Net 18, Wait None, Decode None E2E None 
+RTP TS: 1554664179, Frame Size: 50562, Encode 8, Net 22, Wait None, Decode None E2E None 
+RTP TS: 1554667419, Frame Size: 53794, Encode 8, Net 22, Wait None, Decode None E2E None 
+RTP TS: 1554670569, Frame Size: 59728, Encode 9, Net 24, Wait None, Decode None E2E None 
+RTP TS: 1554673809, Frame Size: 62821, Encode 9, Net 25, Wait None, Decode None E2E None 
+RTP TS: 1554676959, Frame Size: 59255, Encode 8, Net 25, Wait None, Decode None E2E None 
+RTP TS: 1554680109, Frame Size: 57836, Encode 9, Net 24, Wait None, Decode None E2E None 
+RTP TS: 1554683259, Frame Size: 53814, Encode 8, Net 21, Wait None, Decode None E2E None 
+RTP TS: 1554686409, Frame Size: 50691, Encode 8, Net 20, Wait None, Decode None E2E None 
+RTP TS: 1554689649, Frame Size: 44047, Encode 7, Net 18, Wait None, Decode None E2E None 
+RTP TS: 1554692799, Frame Size: 39675, Encode 6, Net 16, Wait None, Decode None E2E None 
+RTP TS: 1554696039, Frame Size: 138057, Encode 9, Net 51, Wait None, Decode None E2E None 
+RTP TS: 1554699189, Frame Size: 39633, Encode 5, Net 33, Wait None, Decode None E2E None 
+RTP TS: 1554702339, Frame Size: 58288, Encode 6, Net 24, Wait None, Decode None E2E None 
+RTP TS: 1554705489, Frame Size: 65039, Encode 7, Net 26, Wait None, Decode None E2E None 
+RTP TS: 1554708729, Frame Size: 74312, Encode 8, Net 29, Wait None, Decode None E2E None 
+RTP TS: 1554711879, Frame Size: 75205, Encode 7, Net 29, Wait None, Decode None E2E None 
+RTP TS: 1554715029, Frame Size: 76198, Encode 8, Net 30, Wait None, Decode None E2E None 
+RTP TS: 1554718179, Frame Size: 72194, Encode 7, Net 28, Wait None, Decode None E2E None 
+RTP TS: 1554721329, Frame Size: 63126, Encode 7, Net 26, Wait None, Decode None E2E None 
+RTP TS: 1554724569, Frame Size: 62785, Encode 8, Net 26, Wait None, Decode None E2E None 
+RTP TS: 1554727719, Frame Size: 58058, Encode 7, Net 24, Wait None, Decode None E2E None 
+RTP TS: 1554730869, Frame Size: 90101, Encode 8, Net 35, Wait None, Decode None E2E None 
+RTP TS: 1554734109, Frame Size: 48668, Encode 6, Net 20, Wait None, Decode None E2E None 
+RTP TS: 1554737259, Frame Size: 63436, Encode 6, Net 26, Wait None, Decode None E2E None 
+RTP TS: 1554740409, Frame Size: 61281, Encode 7, Net 23, Wait None, Decode None E2E None 
+RTP TS: 1554743559, Frame Size: 70590, Encode 6, Net 27, Wait None, Decode None E2E None 
+RTP TS: 1554746799, Frame Size: 63333, Encode 6, Net 25, Wait None, Decode None E2E None 
+RTP TS: 1554749949, Frame Size: 64812, Encode 7, Net 27, Wait None, Decode None E2E None 
+RTP TS: 1554753099, Frame Size: 63253, Encode 7, Net 25, Wait None, Decode None E2E None 
+RTP TS: 1554756339, Frame Size: 67557, Encode 8, Net 28, Wait None, Decode None E2E None 
+RTP TS: 1554759489, Frame Size: 60238, Encode 7, Net 24, Wait None, Decode None E2E None 
+RTP TS: 1554762639, Frame Size: 64076, Encode 7, Net 26, Wait None, Decode None E2E None 
+RTP TS: 1554765789, Frame Size: 59587, Encode 7, Net 25, Wait None, Decode None E2E None 
+RTP TS: 1554769029, Frame Size: 62010, Encode 7, Net 26, Wait None, Decode None E2E None 
+RTP TS: 1554772179, Frame Size: 57981, Encode 7, Net 23, Wait None, Decode None E2E None 
+RTP TS: 1554775329, Frame Size: 52625, Encode 6, Net 19, Wait None, Decode None E2E None 
+RTP TS: 1554778479, Frame Size: 58847, Encode 7, Net 22, Wait None, Decode None E2E None 
+RTP TS: 1554781629, Frame Size: 77905, Encode 7, Net 28, Wait None, Decode None E2E None 
+RTP TS: 1554784779, Frame Size: 57420, Encode 7, Net 21, Wait None, Decode None E2E None 
+RTP TS: 1554787929, Frame Size: 61543, Encode 7, Net 23, Wait None, Decode None E2E None 
+RTP TS: 1554791079, Frame Size: 61929, Encode 7, Net 23, Wait None, Decode None E2E None 
+RTP TS: 1554794319, Frame Size: 52046, Encode 7, Net 19, Wait None, Decode None E2E None 
+RTP TS: 1554797469, Frame Size: 52672, Encode 7, Net 19, Wait None, Decode None E2E None 
+RTP TS: 1554800619, Frame Size: 64508, Encode 7, Net 24, Wait None, Decode None E2E None 
+RTP TS: 1554803859, Frame Size: 61091, Encode 7, Net 22, Wait None, Decode None E2E None 
+RTP TS: 1554807009, Frame Size: 65829, Encode 7, Net 23, Wait None, Decode None E2E None 
+RTP TS: 1554810159, Frame Size: 59923, Encode 7, Net 22, Wait None, Decode None E2E None 
+RTP TS: 1554813399, Frame Size: 66531, Encode 7, Net 24, Wait None, Decode None E2E None 
+RTP TS: 1554816549, Frame Size: 64013, Encode 6, Net 23, Wait None, Decode None E2E None 
+RTP TS: 1554819699, Frame Size: 65116, Encode 6, Net 24, Wait None, Decode None E2E None 
+RTP TS: 1554822939, Frame Size: 62475, Encode 6, Net 23, Wait None, Decode None E2E None 
+RTP TS: 1554826089, Frame Size: 55526, Encode 6, Net 21, Wait None, Decode None E2E None 
+RTP TS: 1554829329, Frame Size: 62199, Encode 5, Net 23, Wait None, Decode None E2E None 
+RTP TS: 1554832479, Frame Size: 81802, Encode 6, Net 28, Wait None, Decode None E2E None 
+RTP TS: 1554835719, Frame Size: 60442, Encode 6, Net 22, Wait None, Decode None E2E None 
+RTP TS: 1554838869, Frame Size: 54132, Encode 5, Net 19, Wait None, Decode None E2E None 
+RTP TS: 1554842109, Frame Size: 71536, Encode 5, Net 25, Wait None, Decode None E2E None 
+RTP TS: 1554845259, Frame Size: 59825, Encode 5, Net 21, Wait None, Decode None E2E None 
+RTP TS: 1554848409, Frame Size: 70427, Encode 5, Net 25, Wait None, Decode None E2E None 
+RTP TS: 1554851559, Frame Size: 67821, Encode 5, Net 24, Wait None, Decode None E2E None 
+RTP TS: 1554854709, Frame Size: 80767, Encode 6, Net 29, Wait None, Decode None E2E None 
+RTP TS: 1554857859, Frame Size: 64999, Encode 5, Net 23, Wait None, Decode None E2E None 
+RTP TS: 1554861099, Frame Size: 72170, Encode 5, Net 24, Wait None, Decode None E2E None 
+RTP TS: 1554864339, Frame Size: 68708, Encode 5, Net 25, Wait None, Decode None E2E None 
+RTP TS: 1554867489, Frame Size: 74289, Encode 7, Net 27, Wait None, Decode None E2E None 
+RTP TS: 1554870639, Frame Size: 71164, Encode 5, Net 26, Wait None, Decode None E2E None 
+RTP TS: 1554873879, Frame Size: 47308, Encode 6, Net 18, Wait None, Decode None E2E None 
+RTP TS: 1554877029, Frame Size: 124862, Encode 7, Net 41, Wait 3, Decode 21 E2E 72 
+RTP TS: 1554880269, Frame Size: 53170, Encode 6, Net 26, Wait 14, Decode 11 E2E 57 
+RTP TS: 1554883419, Frame Size: 71429, Encode 6, Net 26, Wait 12, Decode 11 E2E 55 
+RTP TS: 1554886659, Frame Size: 76099, Encode 6, Net 27, Wait 11, Decode 12 E2E 56 
+RTP TS: 1554889809, Frame Size: 81313, Encode 6, Net 29, Wait 11, Decode 13 E2E 59 
+RTP TS: 1554892959, Frame Size: 86705, Encode 6, Net 30, Wait 13, Decode 13 E2E 62 
+RTP TS: 1554896199, Frame Size: 83831, Encode 7, Net 29, Wait 0, Decode 13 E2E 49 
+RTP TS: 1554899349, Frame Size: 88742, Encode 7, Net 30, Wait 1, Decode 13 E2E 51 
+RTP TS: 1554902499, Frame Size: 85199, Encode 7, Net 29, Wait 2, Decode 13 E2E 51 
+RTP TS: 1554905649, Frame Size: 87922, Encode 7, Net 30, Wait 2, Decode 13 E2E 52 
+RTP TS: 1554908889, Frame Size: 81614, Encode 7, Net 28, Wait 3, Decode 13 E2E 51 
+RTP TS: 1554912039, Frame Size: 78128, Encode 7, Net 27, Wait 5, Decode 12 E2E 51 
+RTP TS: 1554915279, Frame Size: 71001, Encode 7, Net 25, Wait 8, Decode 11 E2E 51 
+RTP TS: 1554918429, Frame Size: 67716, Encode 7, Net 24, Wait 7, Decode 11 E2E 49 
+RTP TS: 1554921579, Frame Size: 68365, Encode 7, Net 23, Wait 7, Decode 11 E2E 48 
+RTP TS: 1554924819, Frame Size: 59015, Encode 7, Net 21, Wait 9, Decode 10 E2E 47 
+RTP TS: 1554927969, Frame Size: 60405, Encode 7, Net 22, Wait 8, Decode 10 E2E 47 
+RTP TS: 1554931209, Frame Size: 77067, Encode 7, Net 27, Wait 4, Decode 12 E2E 50 
+RTP TS: 1554934359, Frame Size: 74415, Encode 7, Net 26, Wait 6, Decode 12 E2E 51 
+RTP TS: 1554937509, Frame Size: 58226, Encode 5, Net 22, Wait 11, Decode 10 E2E 48 
+RTP TS: 1554940659, Frame Size: 79910, Encode 7, Net 29, Wait 5, Decode 12 E2E 53 
+RTP TS: 1554943809, Frame Size: 69188, Encode 6, Net 23, Wait 11, Decode 11 E2E 51 
+RTP TS: 1554947049, Frame Size: 73273, Encode 5, Net 26, Wait 10, Decode 11 E2E 52 
+RTP TS: 1554950199, Frame Size: 72203, Encode 7, Net 24, Wait 9, Decode 11 E2E 51 
+RTP TS: 1554953349, Frame Size: 75333, Encode 5, Net 27, Wait 8, Decode 12 E2E 52 
+RTP TS: 1554956589, Frame Size: 70669, Encode 6, Net 25, Wait 11, Decode 11 E2E 53 
+RTP TS: 1554959739, Frame Size: 71930, Encode 6, Net 24, Wait 12, Decode 11 E2E 53 
+RTP TS: 1554962889, Frame Size: 69257, Encode 6, Net 24, Wait 13, Decode 11 E2E 54 
+RTP TS: 1554966039, Frame Size: 67946, Encode 6, Net 25, Wait 12, Decode 11 E2E 54 
+RTP TS: 1554969279, Frame Size: 70470, Encode 7, Net 24, Wait 13, Decode 11 E2E 55 
+RTP TS: 1554972429, Frame Size: 62910, Encode 7, Net 23, Wait 14, Decode 10 E2E 54 
+RTP TS: 1554975669, Frame Size: 63786, Encode 7, Net 23, Wait 17, Decode 10 E2E 57 
+RTP TS: 1554978819, Frame Size: 65917, Encode 6, Net 22, Wait 19, Decode 10 E2E 57 
+RTP TS: 1554981969, Frame Size: 69514, Encode 7, Net 23, Wait 15, Decode 11 E2E 56 
+RTP TS: 1554985209, Frame Size: 76843, Encode 6, Net 27, Wait 13, Decode 12 E2E 58 
+RTP TS: 1554988359, Frame Size: 70709, Encode 7, Net 24, Wait 16, Decode 11 E2E 58 
+RTP TS: 1554991599, Frame Size: 71269, Encode 7, Net 25, Wait 15, Decode 11 E2E 58 
+RTP TS: 1554994749, Frame Size: 75846, Encode 7, Net 26, Wait 14, Decode 12 E2E 59 
+RTP TS: 1554997899, Frame Size: 79426, Encode 7, Net 27, Wait 14, Decode 12 E2E 60 
+RTP TS: 1555001139, Frame Size: 74428, Encode 7, Net 26, Wait 16, Decode 12 E2E 61 
+RTP TS: 1555004289, Frame Size: 70752, Encode 6, Net 24, Wait 18, Decode 12 E2E 60 
+RTP TS: 1555007439, Frame Size: 87345, Encode 7, Net 29, Wait 12, Decode 13 E2E 61 
+RTP TS: 1555010589, Frame Size: 84027, Encode 7, Net 30, Wait 12, Decode 13 E2E 62 
+RTP TS: 1555013829, Frame Size: 89358, Encode 7, Net 30, Wait 13, Decode 13 E2E 63 
+RTP TS: 1555016979, Frame Size: 79328, Encode 7, Net 27, Wait 17, Decode 12 E2E 63 
+RTP TS: 1555020219, Frame Size: 87370, Encode 7, Net 29, Wait 16, Decode 13 E2E 65 
+RTP TS: 1555023369, Frame Size: 85959, Encode 6, Net 30, Wait 16, Decode 13 E2E 65 
+RTP TS: 1555026519, Frame Size: 91986, Encode 7, Net 32, Wait 14, Decode 13 E2E 66 
+RTP TS: 1555029759, Frame Size: 85627, Encode 6, Net 30, Wait 18, Decode 13 E2E 67 
+RTP TS: 1555032909, Frame Size: 75492, Encode 6, Net 26, Wait 23, Decode 11 E2E 66 
+RTP TS: 1555036059, Frame Size: 95267, Encode 6, Net 32, Wait 15, Decode 14 E2E 67 
+RTP TS: 1555039209, Frame Size: 73038, Encode 5, Net 25, Wait 24, Decode 11 E2E 65 
+RTP TS: 1555042449, Frame Size: 71230, Encode 5, Net 25, Wait 26, Decode 11 E2E 67 
+RTP TS: 1555045599, Frame Size: 67798, Encode 5, Net 24, Wait 27, Decode 10 E2E 66 
+RTP TS: 1555048749, Frame Size: 67297, Encode 5, Net 23, Wait 28, Decode 10 E2E 66 
+RTP TS: 1555051989, Frame Size: 73185, Encode 5, Net 27, Wait 26, Decode 10 E2E 68 
+RTP TS: 1555055139, Frame Size: 178256, Encode 9, Net 60, Wait 1, Decode 23 E2E 93 
+RTP TS: 1555058379, Frame Size: 19723, Encode 4, Net 35, Wait 22, Decode 4 E2E 65 
+RTP TS: 1555061529, Frame Size: 59209, Encode 4, Net 24, Wait 32, Decode 9 E2E 69 
+RTP TS: 1555064769, Frame Size: 78479, Encode 6, Net 29, Wait 22, Decode 12 E2E 69 
+RTP TS: 1555067919, Frame Size: 79160, Encode 6, Net 27, Wait 23, Decode 12 E2E 68 
+RTP TS: 1555071069, Frame Size: 80475, Encode 6, Net 28, Wait 24, Decode 12 E2E 70 
+RTP TS: 1555074309, Frame Size: 76035, Encode 6, Net 26, Wait 27, Decode 11 E2E 70 
+RTP TS: 1555077549, Frame Size: 61437, Encode 5, Net 22, Wait 31, Decode 10 E2E 68 
+RTP TS: 1555080699, Frame Size: 80458, Encode 5, Net 28, Wait 24, Decode 12 E2E 69 
+RTP TS: 1555083849, Frame Size: 76941, Encode 6, Net 27, Wait 25, Decode 12 E2E 70 
+RTP TS: 1555086999, Frame Size: 75648, Encode 6, Net 27, Wait 26, Decode 11 E2E 70 
+RTP TS: 1555090149, Frame Size: 66684, Encode 6, Net 23, Wait 28, Decode 11 E2E 68 
+RTP TS: 1555093389, Frame Size: 79735, Encode 5, Net 27, Wait 24, Decode 12 E2E 68 
+RTP TS: 1555096539, Frame Size: 74801, Encode 6, Net 31, Wait 20, Decode 12 E2E 69 
+RTP TS: 1555099779, Frame Size: 78601, Encode 6, Net 27, Wait 26, Decode 12 E2E 71 
+RTP TS: 1555102929, Frame Size: 72291, Encode 6, Net 27, Wait 25, Decode 11 E2E 69 
+RTP TS: 1555106079, Frame Size: 62718, Encode 6, Net 23, Wait 28, Decode 10 E2E 67 
+RTP TS: 1555109319, Frame Size: 57435, Encode 6, Net 21, Wait 32, Decode 9 E2E 68 
+RTP TS: 1555112469, Frame Size: 56523, Encode 6, Net 21, Wait 30, Decode 9 E2E 66 
+RTP TS: 1555115619, Frame Size: 65106, Encode 6, Net 23, Wait 28, Decode 10 E2E 67 
+RTP TS: 1555118859, Frame Size: 63177, Encode 5, Net 22, Wait 30, Decode 10 E2E 67 
+RTP TS: 1555122009, Frame Size: 64046, Encode 5, Net 23, Wait 29, Decode 10 E2E 67 
+RTP TS: 1555125159, Frame Size: 64699, Encode 5, Net 24, Wait 29, Decode 10 E2E 68 
+RTP TS: 1555128309, Frame Size: 64274, Encode 5, Net 23, Wait 28, Decode 10 E2E 66 
+RTP TS: 1555131459, Frame Size: 66594, Encode 5, Net 25, Wait 26, Decode 10 E2E 66 
+RTP TS: 1555134609, Frame Size: 64492, Encode 5, Net 23, Wait 28, Decode 10 E2E 66 
+RTP TS: 1555137759, Frame Size: 66128, Encode 6, Net 23, Wait 27, Decode 10 E2E 66 
+RTP TS: 1555140909, Frame Size: 68450, Encode 6, Net 25, Wait 25, Decode 10 E2E 66 
+RTP TS: 1555144149, Frame Size: 63854, Encode 6, Net 22, Wait 27, Decode 10 E2E 65 
+RTP TS: 1555147299, Frame Size: 61421, Encode 6, Net 21, Wait 29, Decode 9 E2E 65 
+RTP TS: 1555150539, Frame Size: 63196, Encode 5, Net 22, Wait 28, Decode 10 E2E 65 
+RTP TS: 1555153689, Frame Size: 69483, Encode 5, Net 24, Wait 25, Decode 10 E2E 64 
+RTP TS: 1555156929, Frame Size: 63446, Encode 5, Net 23, Wait 27, Decode 10 E2E 65 
+RTP TS: 1555160079, Frame Size: 63817, Encode 6, Net 23, Wait 25, Decode 10 E2E 64 
+RTP TS: 1555163319, Frame Size: 65274, Encode 5, Net 24, Wait 27, Decode 10 E2E 66 
+RTP TS: 1555166469, Frame Size: 63928, Encode 5, Net 24, Wait None, Decode None E2E None 
+RTP TS: 1555169619, Frame Size: 67317, Encode 6, Net None, Wait None, Decode None E2E None 
+RTP TS: 1555172769, Frame Size: 72021, Encode 5, Net None, Wait None, Decode None E2E None 
+RTP TS: 1555176009, Frame Size: 67297, Encode 5, Net None, Wait None, Decode None E2E None 
+--------------------------------------------------

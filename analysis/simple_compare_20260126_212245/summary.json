@@ -1,0 +1,36 @@
+{
+  "baseline": {
+    "runs": 3,
+    "frames_matched_mean": 0,
+    "latency_p50_ms_mean": null,
+    "latency_p95_ms_mean": null,
+    "latency_p99_ms_mean": null,
+    "latency_mean_ms_mean": null,
+    "stall_count_mean": 0,
+    "stall_duration_ms_mean": 0,
+    "stall_rate_mean": 0,
+    "total_duration_ms_mean": 0,
+    "latency_p50_ms_std": 0.0,
+    "latency_p95_ms_std": 0.0,
+    "stall_count_std": 0.0,
+    "stall_duration_ms_std": 0.0,
+    "stall_rate_std": 0.0
+  },
+  "current": {
+    "runs": 3,
+    "frames_matched_mean": 348.3333333333333,
+    "latency_p50_ms_mean": 30.666666666666668,
+    "latency_p95_ms_mean": 610.1666666666667,
+    "latency_p99_ms_mean": 703.5966666666667,
+    "latency_mean_ms_mean": 195.51398205659075,
+    "stall_count_mean": 3.6666666666666665,
+    "stall_duration_ms_mean": 471.6666666666667,
+    "stall_rate_mean": 0.037916039351690134,
+    "total_duration_ms_mean": 12440.333333333334,
+    "latency_p50_ms_std": 2.6246692913372702,
+    "latency_p95_ms_std": 72.2956929714504,
+    "stall_count_std": 0.9428090415820634,
+    "stall_duration_ms_std": 95.12915197538321,
+    "stall_rate_std": 0.007653464458624364
+  }
+}

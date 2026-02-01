@@ -1,0 +1,3 @@
+label,frames_matched_mean,latency_mean_ms_mean,latency_p50_ms_mean,latency_p50_ms_std,latency_p95_ms_mean,latency_p95_ms_std,latency_p99_ms_mean,runs,stall_count_mean,stall_count_std,stall_duration_ms_mean,stall_duration_ms_std,stall_rate_mean,stall_rate_std,total_duration_ms_mean
+baseline,0,,,0.0,,0.0,,3,0,0.0,0,0.0,0,0.0,0
+current,346,224.3750093177816,30.0,2.943920288775949,706.5999999999999,169.31581930424187,809.3833333333333,3,7.333333333333333,3.681787005729087,872.3333333333334,435.19293294915633,0.07027884947252895,0.035087802309964285,12416.333333333334

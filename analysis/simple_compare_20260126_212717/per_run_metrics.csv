@@ -1,0 +1,7 @@
+frames_matched,frames_recv,frames_sent,label,latency_mean_ms,latency_p50_ms,latency_p95_ms,latency_p99_ms,run_id,stall_count,stall_duration_ms,stall_rate,total_duration_ms
+0,0,0,baseline,,,,,run_01,0,0,0,0
+0,0,0,baseline,,,,,run_02,0,0,0,0
+0,0,0,baseline,,,,,run_03,0,0,0,0
+349,349,359,current,98.34957020057307,32,299.39999999999986,361.6399999999999,run_01,2,220,0.017777777777777778,12375
+348,348,358,current,199.5,30.0,648.65,757.1799999999998,run_02,6,686,0.05522015616195766,12423
+344,344,359,current,223.07558139534885,31.0,698.6499999999996,793.4099999999999,run_03,7,764,0.06149388280746942,12424
