@@ -1,0 +1,520 @@
+[STALL_HEADER]
+codec=H264 resolution=1920x1080 fps_nominal=55 rtx_enabled=1 fec_enabled=0 time_base_ms=2372750774
+stall_rtp_ts=66873997 stall_gap_ms=7557 frame_count_in_window=30
+[WINDOW_SUMMARY]
+max_frame_e2e_ms=1046 loss_packets=0 nack_sent=0 rtx_recv=0 fec_recv=0
+p50_one_way_ms=229 p95_one_way_ms=230
+p95_send_gap_ms=786 p95_net_gap_ms=297 p95_recv_gap_ms=14 p95_dec_gap_ms=15
+coarse_tags=SEND_GAP_DOMINANT
+[FRAME_DIGEST]
+1) rtp_ts=65685817 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=9 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+2) rtp_ts=65687437 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=10 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+3) rtp_ts=65689057 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=10 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+4) rtp_ts=65690677 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=10 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+5) rtp_ts=65692297 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=9 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+6) rtp_ts=65693917 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=10 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+7) rtp_ts=65695537 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=10 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+8) rtp_ts=65697157 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=10 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+9) rtp_ts=65698777 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=9 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+10) rtp_ts=65700397 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=9 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+11) rtp_ts=65702017 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=9 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+12) rtp_ts=65703637 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=11 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+13) rtp_ts=65705257 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=10 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+14) rtp_ts=65706877 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=8 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+15) rtp_ts=65726227 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=13 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+16) rtp_ts=66211237 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=26 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+17) rtp_ts=66212767 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=5 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+18) rtp_ts=66214387 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=7 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+19) rtp_ts=66216007 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=8 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+20) rtp_ts=66217627 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=9 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+21) rtp_ts=66219247 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=9 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+22) rtp_ts=66220867 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=9 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+23) rtp_ts=66222487 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=9 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+24) rtp_ts=66224107 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=9 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+25) rtp_ts=66225727 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=9 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+26) rtp_ts=66227347 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=8 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+27) rtp_ts=66228967 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=9 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+28) rtp_ts=66230587 frame_type=delta frame_size_bytes=0 packets_expected=0 capture_ms=-1 enc_start_ms=-1 enc_end_ms=-1 first_send_ms=-1 last_send_ms=-1 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=10 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+29) rtp_ts=66873997 frame_type=delta frame_size_bytes=82600 packets_expected=78 capture_ms=10786 enc_start_ms=10787 enc_end_ms=10792 first_send_ms=11524 last_send_ms=11591 first_recv_ms=11752 last_recv_ms=11821 deliver_to_decoder_ms=11823 decode_end_ms=11838 decode_time_ms=15 packets_received=78 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+30) rtp_ts=66875617 frame_type=delta frame_size_bytes=6237 packets_expected=7 capture_ms=10804 enc_start_ms=10805 enc_end_ms=10808 first_send_ms=11594 last_send_ms=11598 first_recv_ms=11823 last_recv_ms=11826 deliver_to_decoder_ms=11840 decode_end_ms=11844 decode_time_ms=4 packets_received=7 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+[PACKET_DIGEST]
+1) seq=43976 rtp_ts=66873997 send_ms=11524 recv_ms=11752 size_bytes=61 kind=MEDIA
+2) seq=43977 rtp_ts=66873997 send_ms=11524 recv_ms=11752 size_bytes=1129 kind=MEDIA
+3) seq=43978 rtp_ts=66873997 send_ms=11524 recv_ms=11754 size_bytes=1129 kind=MEDIA
+4) seq=43979 rtp_ts=66873997 send_ms=11524 recv_ms=11754 size_bytes=1129 kind=MEDIA
+5) seq=43980 rtp_ts=66873997 send_ms=11527 recv_ms=11756 size_bytes=1129 kind=MEDIA
+6) seq=43981 rtp_ts=66873997 send_ms=11527 recv_ms=11756 size_bytes=1129 kind=MEDIA
+7) seq=43982 rtp_ts=66873997 send_ms=11527 recv_ms=11757 size_bytes=1130 kind=MEDIA
+8) seq=43983 rtp_ts=66873997 send_ms=11528 recv_ms=11757 size_bytes=1130 kind=MEDIA
+9) seq=43984 rtp_ts=66873997 send_ms=11530 recv_ms=11759 size_bytes=1130 kind=MEDIA
+10) seq=43985 rtp_ts=66873997 send_ms=11530 recv_ms=11759 size_bytes=1130 kind=MEDIA
+11) seq=43986 rtp_ts=66873997 send_ms=11530 recv_ms=11760 size_bytes=1130 kind=MEDIA
+12) seq=43987 rtp_ts=66873997 send_ms=11534 recv_ms=11762 size_bytes=1130 kind=MEDIA
+13) seq=43988 rtp_ts=66873997 send_ms=11534 recv_ms=11762 size_bytes=1130 kind=MEDIA
+14) seq=43989 rtp_ts=66873997 send_ms=11534 recv_ms=11762 size_bytes=1130 kind=MEDIA
+15) seq=43990 rtp_ts=66873997 send_ms=11537 recv_ms=11765 size_bytes=1112 kind=MEDIA
+16) seq=43991 rtp_ts=66873997 send_ms=11537 recv_ms=11765 size_bytes=1112 kind=MEDIA
+17) seq=43992 rtp_ts=66873997 send_ms=11537 recv_ms=11767 size_bytes=1112 kind=MEDIA
+18) seq=43993 rtp_ts=66873997 send_ms=11537 recv_ms=11767 size_bytes=1112 kind=MEDIA
+19) seq=43994 rtp_ts=66873997 send_ms=11540 recv_ms=11769 size_bytes=1113 kind=MEDIA
+20) seq=43995 rtp_ts=66873997 send_ms=11540 recv_ms=11769 size_bytes=1113 kind=MEDIA
+21) seq=43996 rtp_ts=66873997 send_ms=11540 recv_ms=11770 size_bytes=1113 kind=MEDIA
+22) seq=43997 rtp_ts=66873997 send_ms=11543 recv_ms=11772 size_bytes=1113 kind=MEDIA
+23) seq=43998 rtp_ts=66873997 send_ms=11543 recv_ms=11772 size_bytes=1113 kind=MEDIA
+24) seq=43999 rtp_ts=66873997 send_ms=11543 recv_ms=11773 size_bytes=1113 kind=MEDIA
+25) seq=44000 rtp_ts=66873997 send_ms=11543 recv_ms=11773 size_bytes=1113 kind=MEDIA
+26) seq=44001 rtp_ts=66873997 send_ms=11546 recv_ms=11775 size_bytes=1070 kind=MEDIA
+27) seq=44002 rtp_ts=66873997 send_ms=11546 recv_ms=11775 size_bytes=1070 kind=MEDIA
+28) seq=44003 rtp_ts=66873997 send_ms=11546 recv_ms=11776 size_bytes=1070 kind=MEDIA
+29) seq=44004 rtp_ts=66873997 send_ms=11549 recv_ms=11778 size_bytes=1070 kind=MEDIA
+30) seq=44005 rtp_ts=66873997 send_ms=11549 recv_ms=11778 size_bytes=1070 kind=MEDIA
+31) seq=44006 rtp_ts=66873997 send_ms=11549 recv_ms=11779 size_bytes=1070 kind=MEDIA
+32) seq=44007 rtp_ts=66873997 send_ms=11550 recv_ms=11779 size_bytes=1070 kind=MEDIA
+33) seq=44008 rtp_ts=66873997 send_ms=11553 recv_ms=11781 size_bytes=1070 kind=MEDIA
+34) seq=44009 rtp_ts=66873997 send_ms=11553 recv_ms=11781 size_bytes=1070 kind=MEDIA
+35) seq=44010 rtp_ts=66873997 send_ms=11553 recv_ms=11782 size_bytes=1031 kind=MEDIA
+36) seq=44011 rtp_ts=66873997 send_ms=11553 recv_ms=11782 size_bytes=1031 kind=MEDIA
+37) seq=44012 rtp_ts=66873997 send_ms=11556 recv_ms=11784 size_bytes=1032 kind=MEDIA
+38) seq=44013 rtp_ts=66873997 send_ms=11556 recv_ms=11784 size_bytes=1032 kind=MEDIA
+39) seq=44014 rtp_ts=66873997 send_ms=11556 recv_ms=11786 size_bytes=1032 kind=MEDIA
+40) seq=44015 rtp_ts=66873997 send_ms=11559 recv_ms=11788 size_bytes=1032 kind=MEDIA
+41) seq=44016 rtp_ts=66873997 send_ms=11559 recv_ms=11788 size_bytes=1012 kind=MEDIA
+42) seq=44017 rtp_ts=66873997 send_ms=11559 recv_ms=11789 size_bytes=1013 kind=MEDIA
+43) seq=44018 rtp_ts=66873997 send_ms=11559 recv_ms=11789 size_bytes=1013 kind=MEDIA
+44) seq=44019 rtp_ts=66873997 send_ms=11562 recv_ms=11791 size_bytes=1013 kind=MEDIA
+45) seq=44020 rtp_ts=66873997 send_ms=11563 recv_ms=11791 size_bytes=1013 kind=MEDIA
+46) seq=44021 rtp_ts=66873997 send_ms=11563 recv_ms=11792 size_bytes=1032 kind=MEDIA
+47) seq=44022 rtp_ts=66873997 send_ms=11563 recv_ms=11792 size_bytes=1032 kind=MEDIA
+48) seq=44023 rtp_ts=66873997 send_ms=11564 recv_ms=11793 size_bytes=1033 kind=MEDIA
+49) seq=44024 rtp_ts=66873997 send_ms=11564 recv_ms=11793 size_bytes=1033 kind=MEDIA
+50) seq=44025 rtp_ts=66873997 send_ms=11566 recv_ms=11794 size_bytes=1033 kind=MEDIA
+51) seq=44026 rtp_ts=66873997 send_ms=11566 recv_ms=11794 size_bytes=1033 kind=MEDIA
+52) seq=44027 rtp_ts=66873997 send_ms=11567 recv_ms=11796 size_bytes=1033 kind=MEDIA
+53) seq=44028 rtp_ts=66873997 send_ms=11568 recv_ms=11797 size_bytes=1165 kind=MEDIA
+54) seq=44029 rtp_ts=66873997 send_ms=11568 recv_ms=11797 size_bytes=1165 kind=MEDIA
+55) seq=44030 rtp_ts=66873997 send_ms=11571 recv_ms=11800 size_bytes=1165 kind=MEDIA
+56) seq=44031 rtp_ts=66873997 send_ms=11572 recv_ms=11800 size_bytes=1165 kind=MEDIA
+57) seq=44032 rtp_ts=66873997 send_ms=11572 recv_ms=11801 size_bytes=1165 kind=MEDIA
+58) seq=44033 rtp_ts=66873997 send_ms=11575 recv_ms=11803 size_bytes=1165 kind=MEDIA
+59) seq=44034 rtp_ts=66873997 send_ms=11575 recv_ms=11804 size_bytes=1165 kind=MEDIA
+60) seq=44035 rtp_ts=66873997 send_ms=11575 recv_ms=11804 size_bytes=1165 kind=MEDIA
+61) seq=44036 rtp_ts=66873997 send_ms=11575 recv_ms=11805 size_bytes=1166 kind=MEDIA
+62) seq=44037 rtp_ts=66873997 send_ms=11578 recv_ms=11807 size_bytes=1166 kind=MEDIA
+63) seq=44038 rtp_ts=66873997 send_ms=11578 recv_ms=11807 size_bytes=1166 kind=MEDIA
+64) seq=44039 rtp_ts=66873997 send_ms=11578 recv_ms=11808 size_bytes=1132 kind=MEDIA
+65) seq=44040 rtp_ts=66873997 send_ms=11581 recv_ms=11810 size_bytes=1132 kind=MEDIA
+66) seq=44041 rtp_ts=66873997 send_ms=11581 recv_ms=11810 size_bytes=1132 kind=MEDIA
+67) seq=44042 rtp_ts=66873997 send_ms=11581 recv_ms=11811 size_bytes=1132 kind=MEDIA
+68) seq=44043 rtp_ts=66873997 send_ms=11582 recv_ms=11811 size_bytes=1132 kind=MEDIA
+69) seq=44044 rtp_ts=66873997 send_ms=11582 recv_ms=11811 size_bytes=1132 kind=MEDIA
+70) seq=44045 rtp_ts=66873997 send_ms=11585 recv_ms=11813 size_bytes=1132 kind=MEDIA
+71) seq=44046 rtp_ts=66873997 send_ms=11585 recv_ms=11813 size_bytes=1132 kind=MEDIA
+72) seq=44047 rtp_ts=66873997 send_ms=11588 recv_ms=11816 size_bytes=1133 kind=MEDIA
+73) seq=44048 rtp_ts=66873997 send_ms=11588 recv_ms=11817 size_bytes=1133 kind=MEDIA
+74) seq=44049 rtp_ts=66873997 send_ms=11588 recv_ms=11817 size_bytes=1133 kind=MEDIA
+75) seq=44050 rtp_ts=66873997 send_ms=11588 recv_ms=11817 size_bytes=1133 kind=MEDIA
+76) seq=44051 rtp_ts=66873997 send_ms=11591 recv_ms=11819 size_bytes=1133 kind=MEDIA
+77) seq=44052 rtp_ts=66873997 send_ms=11591 recv_ms=11820 size_bytes=1133 kind=MEDIA
+78) seq=44053 rtp_ts=66873997 send_ms=11591 recv_ms=11821 size_bytes=1133 kind=MEDIA
+[CONTROL_DIGEST]
+1) event=BWE_TARGET_RATE ts_ms=0 bitrate_bps=17238363
+2) event=ENCODER_TARGET_RATE ts_ms=0 bitrate_bps=16247955
+3) event=BWE_TARGET_RATE ts_ms=54 bitrate_bps=17310018
+4) event=ENCODER_TARGET_RATE ts_ms=54 bitrate_bps=16315378
+5) event=BWE_TARGET_RATE ts_ms=102 bitrate_bps=17374349
+6) event=ENCODER_TARGET_RATE ts_ms=102 bitrate_bps=16375845
+7) event=BWE_TARGET_RATE ts_ms=150 bitrate_bps=17438035
+8) event=ENCODER_TARGET_RATE ts_ms=150 bitrate_bps=16435083
+9) event=BWE_TARGET_RATE ts_ms=204 bitrate_bps=17511356
+10) event=ENCODER_TARGET_RATE ts_ms=204 bitrate_bps=16504012
+11) event=BWE_TARGET_RATE ts_ms=252 bitrate_bps=17575464
+12) event=ENCODER_TARGET_RATE ts_ms=252 bitrate_bps=16563944
+13) event=BWE_TARGET_RATE ts_ms=306 bitrate_bps=17648742
+14) event=ENCODER_TARGET_RATE ts_ms=306 bitrate_bps=16632870
+15) event=BWE_TARGET_RATE ts_ms=399 bitrate_bps=17768478
+16) event=ENCODER_TARGET_RATE ts_ms=399 bitrate_bps=16745478
+17) event=BWE_TARGET_RATE ts_ms=456 bitrate_bps=17853136
+18) event=ENCODER_TARGET_RATE ts_ms=456 bitrate_bps=16824328
+19) event=BWE_TARGET_RATE ts_ms=503 bitrate_bps=17919930
+20) event=ENCODER_TARGET_RATE ts_ms=503 bitrate_bps=16886954
+21) event=BWE_TARGET_RATE ts_ms=553 bitrate_bps=17986575
+22) event=ENCODER_TARGET_RATE ts_ms=553 bitrate_bps=16949719
+23) event=BWE_TARGET_RATE ts_ms=606 bitrate_bps=18061304
+24) event=ENCODER_TARGET_RATE ts_ms=606 bitrate_bps=17019712
+25) event=BWE_TARGET_RATE ts_ms=654 bitrate_bps=18127529
+26) event=ENCODER_TARGET_RATE ts_ms=654 bitrate_bps=17081593
+27) event=BWE_TARGET_RATE ts_ms=708 bitrate_bps=18203658
+28) event=ENCODER_TARGET_RATE ts_ms=708 bitrate_bps=17153642
+29) event=BWE_TARGET_RATE ts_ms=756 bitrate_bps=18270426
+30) event=ENCODER_TARGET_RATE ts_ms=756 bitrate_bps=17216674
+31) event=BWE_TARGET_RATE ts_ms=810 bitrate_bps=18346374
+32) event=ENCODER_TARGET_RATE ts_ms=810 bitrate_bps=17287934
+33) event=BWE_TARGET_RATE ts_ms=857 bitrate_bps=18414085
+34) event=ENCODER_TARGET_RATE ts_ms=857 bitrate_bps=17351533
+35) event=BWE_TARGET_RATE ts_ms=1053 bitrate_bps=18673132
+36) event=ENCODER_TARGET_RATE ts_ms=1053 bitrate_bps=17597228
+37) event=BWE_TARGET_RATE ts_ms=1099 bitrate_bps=18758722
+38) event=ENCODER_TARGET_RATE ts_ms=1099 bitrate_bps=17678018
+39) event=BWE_TARGET_RATE ts_ms=1202 bitrate_bps=18836355
+40) event=ENCODER_TARGET_RATE ts_ms=1202 bitrate_bps=17750915
+41) event=BWE_TARGET_RATE ts_ms=1248 bitrate_bps=18905017
+42) event=ENCODER_TARGET_RATE ts_ms=1248 bitrate_bps=17815545
+43) event=BWE_TARGET_RATE ts_ms=1303 bitrate_bps=18985067
+44) event=ENCODER_TARGET_RATE ts_ms=1303 bitrate_bps=17891227
+45) event=BWE_TARGET_RATE ts_ms=1350 bitrate_bps=19054167
+46) event=ENCODER_TARGET_RATE ts_ms=1350 bitrate_bps=17955935
+47) event=BWE_TARGET_RATE ts_ms=1404 bitrate_bps=19134482
+48) event=ENCODER_TARGET_RATE ts_ms=1404 bitrate_bps=18031970
+49) event=BWE_TARGET_RATE ts_ms=1452 bitrate_bps=19205113
+50) event=ENCODER_TARGET_RATE ts_ms=1452 bitrate_bps=18098697
+51) event=BWE_TARGET_RATE ts_ms=1500 bitrate_bps=19275523
+52) event=ENCODER_TARGET_RATE ts_ms=1500 bitrate_bps=18164659
+53) event=BWE_TARGET_RATE ts_ms=1555 bitrate_bps=19356829
+54) event=ENCODER_TARGET_RATE ts_ms=1555 bitrate_bps=18241469
+55) event=BWE_TARGET_RATE ts_ms=1602 bitrate_bps=19427349
+56) event=ENCODER_TARGET_RATE ts_ms=1602 bitrate_bps=18308085
+57) event=BWE_TARGET_RATE ts_ms=1656 bitrate_bps=19508453
+58) event=ENCODER_TARGET_RATE ts_ms=1656 bitrate_bps=18384741
+59) event=BWE_TARGET_RATE ts_ms=1704 bitrate_bps=19581114
+60) event=ENCODER_TARGET_RATE ts_ms=1704 bitrate_bps=18452858
+61) event=BWE_TARGET_RATE ts_ms=1751 bitrate_bps=19652881
+62) event=ENCODER_TARGET_RATE ts_ms=1751 bitrate_bps=18520753
+63) event=BWE_TARGET_RATE ts_ms=1806 bitrate_bps=19735662
+64) event=ENCODER_TARGET_RATE ts_ms=1806 bitrate_bps=18599150
+65) event=BWE_TARGET_RATE ts_ms=1956 bitrate_bps=19963606
+66) event=ENCODER_TARGET_RATE ts_ms=1956 bitrate_bps=18812558
+67) event=BWE_TARGET_RATE ts_ms=2107 bitrate_bps=19964606
+68) event=ENCODER_TARGET_RATE ts_ms=2107 bitrate_bps=18811550
+69) event=BWE_TARGET_RATE ts_ms=2160 bitrate_bps=20047015
+70) event=ENCODER_TARGET_RATE ts_ms=2160 bitrate_bps=18888967
+71) event=BWE_TARGET_RATE ts_ms=2208 bitrate_bps=20120702
+72) event=ENCODER_TARGET_RATE ts_ms=2208 bitrate_bps=18957790
+73) event=BWE_TARGET_RATE ts_ms=2263 bitrate_bps=20205755
+74) event=ENCODER_TARGET_RATE ts_ms=2263 bitrate_bps=19038059
+75) event=BWE_TARGET_RATE ts_ms=2310 bitrate_bps=20279835
+76) event=ENCODER_TARGET_RATE ts_ms=2310 bitrate_bps=19107267
+77) event=BWE_TARGET_RATE ts_ms=2364 bitrate_bps=20364694
+78) event=ENCODER_TARGET_RATE ts_ms=2364 bitrate_bps=19187182
+79) event=BWE_TARGET_RATE ts_ms=2412 bitrate_bps=20439898
+80) event=ENCODER_TARGET_RATE ts_ms=2412 bitrate_bps=19256954
+81) event=BWE_TARGET_RATE ts_ms=2466 bitrate_bps=20525070
+82) event=ENCODER_TARGET_RATE ts_ms=2466 bitrate_bps=19336542
+83) event=BWE_TARGET_RATE ts_ms=2514 bitrate_bps=20599972
+84) event=ENCODER_TARGET_RATE ts_ms=2514 bitrate_bps=19407060
+85) event=BWE_TARGET_RATE ts_ms=2562 bitrate_bps=20677283
+86) event=ENCODER_TARGET_RATE ts_ms=2562 bitrate_bps=19479819
+87) event=BWE_TARGET_RATE ts_ms=2616 bitrate_bps=20763510
+88) event=ENCODER_TARGET_RATE ts_ms=2616 bitrate_bps=19560590
+89) event=BWE_TARGET_RATE ts_ms=2664 bitrate_bps=20840028
+90) event=ENCODER_TARGET_RATE ts_ms=2664 bitrate_bps=19631884
+91) event=BWE_TARGET_RATE ts_ms=2718 bitrate_bps=20927221
+92) event=ENCODER_TARGET_RATE ts_ms=2718 bitrate_bps=19713589
+93) event=BWE_TARGET_RATE ts_ms=2766 bitrate_bps=21004218
+94) event=ENCODER_TARGET_RATE ts_ms=2766 bitrate_bps=19785658
+95) event=BWE_TARGET_RATE ts_ms=2820 bitrate_bps=21092245
+96) event=ENCODER_TARGET_RATE ts_ms=2820 bitrate_bps=19868149
+97) event=BWE_TARGET_RATE ts_ms=2868 bitrate_bps=21169024
+98) event=ENCODER_TARGET_RATE ts_ms=2868 bitrate_bps=19940888
+99) event=BWE_TARGET_RATE ts_ms=2916 bitrate_bps=21248248
+100) event=ENCODER_TARGET_RATE ts_ms=2916 bitrate_bps=20014872
+101) event=BWE_TARGET_RATE ts_ms=2970 bitrate_bps=21336565
+102) event=ENCODER_TARGET_RATE ts_ms=2970 bitrate_bps=20097589
+103) event=BWE_TARGET_RATE ts_ms=3018 bitrate_bps=21414763
+104) event=ENCODER_TARGET_RATE ts_ms=3018 bitrate_bps=20171051
+105) event=BWE_TARGET_RATE ts_ms=3072 bitrate_bps=21504106
+106) event=ENCODER_TARGET_RATE ts_ms=3072 bitrate_bps=20255418
+107) event=BWE_TARGET_RATE ts_ms=3120 bitrate_bps=21583398
+108) event=ENCODER_TARGET_RATE ts_ms=3120 bitrate_bps=20330270
+109) event=BWE_TARGET_RATE ts_ms=3174 bitrate_bps=21674275
+110) event=ENCODER_TARGET_RATE ts_ms=3174 bitrate_bps=20416299
+111) event=BWE_TARGET_RATE ts_ms=3222 bitrate_bps=21753854
+112) event=ENCODER_TARGET_RATE ts_ms=3222 bitrate_bps=20490862
+113) event=BWE_TARGET_RATE ts_ms=3276 bitrate_bps=21844704
+114) event=ENCODER_TARGET_RATE ts_ms=3276 bitrate_bps=20576704
+115) event=BWE_TARGET_RATE ts_ms=3324 bitrate_bps=21925571
+116) event=ENCODER_TARGET_RATE ts_ms=3324 bitrate_bps=20653139
+117) event=BWE_TARGET_RATE ts_ms=3378 bitrate_bps=22017001
+118) event=ENCODER_TARGET_RATE ts_ms=3378 bitrate_bps=20739097
+119) event=BWE_TARGET_RATE ts_ms=3426 bitrate_bps=22098660
+120) event=ENCODER_TARGET_RATE ts_ms=3426 bitrate_bps=20816476
+121) event=BWE_TARGET_RATE ts_ms=3475 bitrate_bps=22180812
+122) event=ENCODER_TARGET_RATE ts_ms=3475 bitrate_bps=20892372
+123) event=BWE_TARGET_RATE ts_ms=3528 bitrate_bps=22272112
+124) event=ENCODER_TARGET_RATE ts_ms=3528 bitrate_bps=20977440
+125) event=BWE_TARGET_RATE ts_ms=3577 bitrate_bps=22355819
+126) event=ENCODER_TARGET_RATE ts_ms=3577 bitrate_bps=21056283
+127) event=BWE_TARGET_RATE ts_ms=3630 bitrate_bps=22448238
+128) event=ENCODER_TARGET_RATE ts_ms=3630 bitrate_bps=21142750
+129) event=BWE_TARGET_RATE ts_ms=3678 bitrate_bps=22531684
+130) event=ENCODER_TARGET_RATE ts_ms=3678 bitrate_bps=21221900
+131) event=BWE_TARGET_RATE ts_ms=3727 bitrate_bps=22615679
+132) event=ENCODER_TARGET_RATE ts_ms=3727 bitrate_bps=21300471
+133) event=BWE_TARGET_RATE ts_ms=3780 bitrate_bps=22708863
+134) event=ENCODER_TARGET_RATE ts_ms=3780 bitrate_bps=21387815
+135) event=BWE_TARGET_RATE ts_ms=3828 bitrate_bps=22792866
+136) event=ENCODER_TARGET_RATE ts_ms=3828 bitrate_bps=21466002
+137) event=BWE_TARGET_RATE ts_ms=3882 bitrate_bps=22888443
+138) event=ENCODER_TARGET_RATE ts_ms=3882 bitrate_bps=21556683
+139) event=BWE_TARGET_RATE ts_ms=3930 bitrate_bps=22972724
+140) event=ENCODER_TARGET_RATE ts_ms=3930 bitrate_bps=21636412
+141) event=BWE_TARGET_RATE ts_ms=4134 bitrate_bps=14848440
+142) event=ENCODER_TARGET_RATE ts_ms=4134 bitrate_bps=13974008
+143) event=BWE_TARGET_RATE ts_ms=4387 bitrate_bps=14849301
+144) event=ENCODER_TARGET_RATE ts_ms=4387 bitrate_bps=13974053
+145) event=BWE_TARGET_RATE ts_ms=4434 bitrate_bps=14850051
+146) event=ENCODER_TARGET_RATE ts_ms=4434 bitrate_bps=13977211
+147) event=BWE_TARGET_RATE ts_ms=4788 bitrate_bps=14850817
+148) event=ENCODER_TARGET_RATE ts_ms=4788 bitrate_bps=13978217
+149) event=BWE_TARGET_RATE ts_ms=4835 bitrate_bps=14851570
+150) event=ENCODER_TARGET_RATE ts_ms=4835 bitrate_bps=13979122
+151) event=BWE_TARGET_RATE ts_ms=4890 bitrate_bps=14852430
+152) event=ENCODER_TARGET_RATE ts_ms=4890 bitrate_bps=13980350
+153) event=BWE_TARGET_RATE ts_ms=4938 bitrate_bps=14853198
+154) event=ENCODER_TARGET_RATE ts_ms=4938 bitrate_bps=13981630
+155) event=BWE_TARGET_RATE ts_ms=4992 bitrate_bps=14854049
+156) event=ENCODER_TARGET_RATE ts_ms=4992 bitrate_bps=13982529
+157) event=BWE_TARGET_RATE ts_ms=5040 bitrate_bps=14854813
+158) event=ENCODER_TARGET_RATE ts_ms=5040 bitrate_bps=13984405
+159) event=BWE_TARGET_RATE ts_ms=5087 bitrate_bps=14855564
+160) event=ENCODER_TARGET_RATE ts_ms=5087 bitrate_bps=13985516
+161) event=BWE_TARGET_RATE ts_ms=5141 bitrate_bps=14856417
+162) event=ENCODER_TARGET_RATE ts_ms=5141 bitrate_bps=13987153
+163) event=BWE_TARGET_RATE ts_ms=5190 bitrate_bps=14857188
+164) event=ENCODER_TARGET_RATE ts_ms=5190 bitrate_bps=13988596
+165) event=BWE_TARGET_RATE ts_ms=5243 bitrate_bps=14858035
+166) event=ENCODER_TARGET_RATE ts_ms=5243 bitrate_bps=13990083
+167) event=BWE_TARGET_RATE ts_ms=5496 bitrate_bps=9929565
+168) event=ENCODER_TARGET_RATE ts_ms=5496 bitrate_bps=9346549
+169) event=BWE_TARGET_RATE ts_ms=5897 bitrate_bps=9930311
+170) event=ENCODER_TARGET_RATE ts_ms=5897 bitrate_bps=9352959
+171) event=BWE_TARGET_RATE ts_ms=5951 bitrate_bps=9931166
+172) event=ENCODER_TARGET_RATE ts_ms=5951 bitrate_bps=9354350
+173) event=BWE_TARGET_RATE ts_ms=5999 bitrate_bps=9931922
+174) event=ENCODER_TARGET_RATE ts_ms=5999 bitrate_bps=9355394
+175) event=BWE_TARGET_RATE ts_ms=6048 bitrate_bps=9932682
+176) event=ENCODER_TARGET_RATE ts_ms=6048 bitrate_bps=9356066
+177) event=BWE_TARGET_RATE ts_ms=6102 bitrate_bps=9933535
+178) event=ENCODER_TARGET_RATE ts_ms=6102 bitrate_bps=9357287
+179) event=BWE_TARGET_RATE ts_ms=6149 bitrate_bps=9934287
+180) event=ENCODER_TARGET_RATE ts_ms=6149 bitrate_bps=9358239
+181) event=BWE_TARGET_RATE ts_ms=6203 bitrate_bps=9935135
+182) event=ENCODER_TARGET_RATE ts_ms=6203 bitrate_bps=9359647
+183) event=BWE_TARGET_RATE ts_ms=6252 bitrate_bps=9935901
+184) event=ENCODER_TARGET_RATE ts_ms=6252 bitrate_bps=9361045
+185) event=BWE_TARGET_RATE ts_ms=6300 bitrate_bps=9936652
+186) event=ENCODER_TARGET_RATE ts_ms=6300 bitrate_bps=9362652
+187) event=BWE_TARGET_RATE ts_ms=6354 bitrate_bps=9937505
+188) event=ENCODER_TARGET_RATE ts_ms=6354 bitrate_bps=9364097
+189) event=BWE_TARGET_RATE ts_ms=6401 bitrate_bps=9938255
+190) event=ENCODER_TARGET_RATE ts_ms=6401 bitrate_bps=9365335
+191) event=BWE_TARGET_RATE ts_ms=6455 bitrate_bps=9939110
+192) event=ENCODER_TARGET_RATE ts_ms=6455 bitrate_bps=9366142
+193) event=BWE_TARGET_RATE ts_ms=6504 bitrate_bps=9939870
+194) event=ENCODER_TARGET_RATE ts_ms=6504 bitrate_bps=9367254
+195) event=BWE_TARGET_RATE ts_ms=6551 bitrate_bps=9940624
+196) event=ENCODER_TARGET_RATE ts_ms=6551 bitrate_bps=9368896
+197) event=BWE_TARGET_RATE ts_ms=6605 bitrate_bps=9941473
+198) event=ENCODER_TARGET_RATE ts_ms=6605 bitrate_bps=9370321
+199) event=BWE_TARGET_RATE ts_ms=6653 bitrate_bps=9942229
+200) event=ENCODER_TARGET_RATE ts_ms=6653 bitrate_bps=9370525
+201) event=BWE_TARGET_RATE ts_ms=6708 bitrate_bps=9943088
+202) event=ENCODER_TARGET_RATE ts_ms=6708 bitrate_bps=9371704
+203) event=BWE_TARGET_RATE ts_ms=6756 bitrate_bps=9943842
+204) event=ENCODER_TARGET_RATE ts_ms=6756 bitrate_bps=9372634
+205) event=BWE_TARGET_RATE ts_ms=6809 bitrate_bps=9944686
+206) event=ENCODER_TARGET_RATE ts_ms=6809 bitrate_bps=9373494
+207) event=BWE_TARGET_RATE ts_ms=6857 bitrate_bps=9945442
+208) event=ENCODER_TARGET_RATE ts_ms=6857 bitrate_bps=9374194
+209) event=BWE_TARGET_RATE ts_ms=6911 bitrate_bps=9946294
+210) event=ENCODER_TARGET_RATE ts_ms=6911 bitrate_bps=9374846
+211) event=BWE_TARGET_RATE ts_ms=6959 bitrate_bps=9947056
+212) event=ENCODER_TARGET_RATE ts_ms=6959 bitrate_bps=9375768
+213) event=BWE_TARGET_RATE ts_ms=7007 bitrate_bps=9947809
+214) event=ENCODER_TARGET_RATE ts_ms=7007 bitrate_bps=9376889
+215) event=BWE_TARGET_RATE ts_ms=7062 bitrate_bps=9948670
+216) event=ENCODER_TARGET_RATE ts_ms=7062 bitrate_bps=9377982
+217) event=BWE_TARGET_RATE ts_ms=7110 bitrate_bps=9949431
+218) event=ENCODER_TARGET_RATE ts_ms=7110 bitrate_bps=9378863
+219) event=BWE_TARGET_RATE ts_ms=7163 bitrate_bps=9950277
+220) event=ENCODER_TARGET_RATE ts_ms=7163 bitrate_bps=9379613
+221) event=BWE_TARGET_RATE ts_ms=7212 bitrate_bps=9951039
+222) event=ENCODER_TARGET_RATE ts_ms=7212 bitrate_bps=9380311
+223) event=BWE_TARGET_RATE ts_ms=7265 bitrate_bps=9951885
+224) event=ENCODER_TARGET_RATE ts_ms=7265 bitrate_bps=9380517
+225) event=BWE_TARGET_RATE ts_ms=7314 bitrate_bps=9952651
+226) event=ENCODER_TARGET_RATE ts_ms=7314 bitrate_bps=9381379
+227) event=BWE_TARGET_RATE ts_ms=7361 bitrate_bps=9953398
+228) event=ENCODER_TARGET_RATE ts_ms=7361 bitrate_bps=9382342
+229) event=BWE_TARGET_RATE ts_ms=7416 bitrate_bps=9954257
+230) event=ENCODER_TARGET_RATE ts_ms=7416 bitrate_bps=9383201
+231) event=BWE_TARGET_RATE ts_ms=7463 bitrate_bps=9955007
+232) event=ENCODER_TARGET_RATE ts_ms=7463 bitrate_bps=9383791
+233) event=BWE_TARGET_RATE ts_ms=7518 bitrate_bps=9955873
+234) event=ENCODER_TARGET_RATE ts_ms=7518 bitrate_bps=9384649
+235) event=BWE_TARGET_RATE ts_ms=7566 bitrate_bps=9956627
+236) event=ENCODER_TARGET_RATE ts_ms=7566 bitrate_bps=9385347
+237) event=BWE_TARGET_RATE ts_ms=7620 bitrate_bps=9957478
+238) event=ENCODER_TARGET_RATE ts_ms=7620 bitrate_bps=9386382
+239) event=BWE_TARGET_RATE ts_ms=7667 bitrate_bps=9958227
+240) event=ENCODER_TARGET_RATE ts_ms=7667 bitrate_bps=9387267
+241) event=BWE_TARGET_RATE ts_ms=7722 bitrate_bps=9959092
+242) event=ENCODER_TARGET_RATE ts_ms=7722 bitrate_bps=9388252
+243) event=BWE_TARGET_RATE ts_ms=7770 bitrate_bps=9959845
+244) event=ENCODER_TARGET_RATE ts_ms=7770 bitrate_bps=9389229
+245) event=BWE_TARGET_RATE ts_ms=7823 bitrate_bps=9960696
+246) event=ENCODER_TARGET_RATE ts_ms=7823 bitrate_bps=9390112
+247) event=BWE_TARGET_RATE ts_ms=7871 bitrate_bps=9961454
+248) event=ENCODER_TARGET_RATE ts_ms=7871 bitrate_bps=9390366
+249) event=BWE_TARGET_RATE ts_ms=7925 bitrate_bps=9962305
+250) event=ENCODER_TARGET_RATE ts_ms=7925 bitrate_bps=9390713
+251) event=BWE_TARGET_RATE ts_ms=7974 bitrate_bps=9963073
+252) event=ENCODER_TARGET_RATE ts_ms=7974 bitrate_bps=9391465
+253) event=BWE_TARGET_RATE ts_ms=8027 bitrate_bps=9963916
+254) event=ENCODER_TARGET_RATE ts_ms=8027 bitrate_bps=9392340
+255) event=BWE_TARGET_RATE ts_ms=8076 bitrate_bps=9964687
+256) event=ENCODER_TARGET_RATE ts_ms=8076 bitrate_bps=9393143
+257) event=BWE_TARGET_RATE ts_ms=8123 bitrate_bps=9965432
+258) event=ENCODER_TARGET_RATE ts_ms=8123 bitrate_bps=9393960
+259) event=BWE_TARGET_RATE ts_ms=8178 bitrate_bps=9966296
+260) event=ENCODER_TARGET_RATE ts_ms=8178 bitrate_bps=9394632
+261) event=BWE_TARGET_RATE ts_ms=8226 bitrate_bps=9967058
+262) event=ENCODER_TARGET_RATE ts_ms=8226 bitrate_bps=9394866
+263) event=BWE_TARGET_RATE ts_ms=8279 bitrate_bps=9967902
+264) event=ENCODER_TARGET_RATE ts_ms=8279 bitrate_bps=9395542
+265) event=BWE_TARGET_RATE ts_ms=8328 bitrate_bps=9968667
+266) event=ENCODER_TARGET_RATE ts_ms=8328 bitrate_bps=9396067
+267) event=BWE_TARGET_RATE ts_ms=8382 bitrate_bps=9969522
+268) event=ENCODER_TARGET_RATE ts_ms=8382 bitrate_bps=9396938
+269) event=BWE_TARGET_RATE ts_ms=8429 bitrate_bps=9970276
+270) event=ENCODER_TARGET_RATE ts_ms=8429 bitrate_bps=9397268
+271) event=BWE_TARGET_RATE ts_ms=8478 bitrate_bps=9971045
+272) event=ENCODER_TARGET_RATE ts_ms=8478 bitrate_bps=9398117
+273) event=BWE_TARGET_RATE ts_ms=8532 bitrate_bps=9971899
+274) event=ENCODER_TARGET_RATE ts_ms=8532 bitrate_bps=9398515
+275) event=BWE_TARGET_RATE ts_ms=8580 bitrate_bps=9972656
+276) event=ENCODER_TARGET_RATE ts_ms=8580 bitrate_bps=9399400
+277) event=BWE_TARGET_RATE ts_ms=8634 bitrate_bps=9973506
+278) event=ENCODER_TARGET_RATE ts_ms=8634 bitrate_bps=9400274
+279) event=BWE_TARGET_RATE ts_ms=8682 bitrate_bps=9974268
+280) event=ENCODER_TARGET_RATE ts_ms=8682 bitrate_bps=9401068
+281) event=BWE_TARGET_RATE ts_ms=8735 bitrate_bps=9975112
+282) event=ENCODER_TARGET_RATE ts_ms=8735 bitrate_bps=9401920
+283) event=BWE_TARGET_RATE ts_ms=8784 bitrate_bps=9975879
+284) event=ENCODER_TARGET_RATE ts_ms=8784 bitrate_bps=9402487
+285) event=BWE_TARGET_RATE ts_ms=8838 bitrate_bps=9976735
+286) event=ENCODER_TARGET_RATE ts_ms=8838 bitrate_bps=9403151
+287) event=BWE_TARGET_RATE ts_ms=8886 bitrate_bps=9977500
+288) event=ENCODER_TARGET_RATE ts_ms=8886 bitrate_bps=9404364
+289) event=BWE_TARGET_RATE ts_ms=8933 bitrate_bps=9978246
+290) event=ENCODER_TARGET_RATE ts_ms=8933 bitrate_bps=9404806
+291) event=BWE_TARGET_RATE ts_ms=8988 bitrate_bps=9979107
+292) event=ENCODER_TARGET_RATE ts_ms=8988 bitrate_bps=9405427
+293) event=BWE_TARGET_RATE ts_ms=9035 bitrate_bps=9979867
+294) event=ENCODER_TARGET_RATE ts_ms=9035 bitrate_bps=9405947
+295) event=BWE_TARGET_RATE ts_ms=9084 bitrate_bps=9980631
+296) event=ENCODER_TARGET_RATE ts_ms=9084 bitrate_bps=9406655
+297) event=BWE_TARGET_RATE ts_ms=9137 bitrate_bps=9981480
+298) event=ENCODER_TARGET_RATE ts_ms=9137 bitrate_bps=9406832
+299) event=BWE_TARGET_RATE ts_ms=9185 bitrate_bps=9982234
+300) event=ENCODER_TARGET_RATE ts_ms=9185 bitrate_bps=9407642
+301) event=BWE_TARGET_RATE ts_ms=9240 bitrate_bps=9983102
+302) event=ENCODER_TARGET_RATE ts_ms=9240 bitrate_bps=9408782
+303) event=BWE_TARGET_RATE ts_ms=9287 bitrate_bps=9983856
+304) event=ENCODER_TARGET_RATE ts_ms=9287 bitrate_bps=9409728
+305) event=BWE_TARGET_RATE ts_ms=9342 bitrate_bps=9984716
+306) event=ENCODER_TARGET_RATE ts_ms=9342 bitrate_bps=9410604
+307) event=BWE_TARGET_RATE ts_ms=9390 bitrate_bps=9985479
+308) event=ENCODER_TARGET_RATE ts_ms=9390 bitrate_bps=9411423
+309) event=BWE_TARGET_RATE ts_ms=9437 bitrate_bps=9986230
+310) event=ENCODER_TARGET_RATE ts_ms=9437 bitrate_bps=9412358
+311) event=BWE_TARGET_RATE ts_ms=9491 bitrate_bps=9987084
+312) event=ENCODER_TARGET_RATE ts_ms=9491 bitrate_bps=9412956
+313) event=BWE_TARGET_RATE ts_ms=9540 bitrate_bps=9987856
+314) event=ENCODER_TARGET_RATE ts_ms=9540 bitrate_bps=9413480
+315) event=BWE_TARGET_RATE ts_ms=9593 bitrate_bps=9988699
+316) event=ENCODER_TARGET_RATE ts_ms=9593 bitrate_bps=9414059
+317) event=BWE_TARGET_RATE ts_ms=9642 bitrate_bps=9989464
+318) event=ENCODER_TARGET_RATE ts_ms=9642 bitrate_bps=9414744
+319) event=BWE_TARGET_RATE ts_ms=9696 bitrate_bps=9990328
+320) event=ENCODER_TARGET_RATE ts_ms=9696 bitrate_bps=9415504
+321) event=BWE_TARGET_RATE ts_ms=9743 bitrate_bps=9991075
+322) event=ENCODER_TARGET_RATE ts_ms=9743 bitrate_bps=9415283
+323) event=BWE_TARGET_RATE ts_ms=9792 bitrate_bps=9991842
+324) event=ENCODER_TARGET_RATE ts_ms=9792 bitrate_bps=9416082
+325) event=BWE_TARGET_RATE ts_ms=9846 bitrate_bps=9992704
+326) event=ENCODER_TARGET_RATE ts_ms=9846 bitrate_bps=9416992
+327) event=BWE_TARGET_RATE ts_ms=9893 bitrate_bps=9993453
+328) event=ENCODER_TARGET_RATE ts_ms=9893 bitrate_bps=9417877
+329) event=BWE_TARGET_RATE ts_ms=9948 bitrate_bps=9994314
+330) event=ENCODER_TARGET_RATE ts_ms=9948 bitrate_bps=9418946
+331) event=BWE_TARGET_RATE ts_ms=9996 bitrate_bps=9995076
+332) event=ENCODER_TARGET_RATE ts_ms=9996 bitrate_bps=9419716
+333) event=BWE_TARGET_RATE ts_ms=10044 bitrate_bps=9995843
+334) event=ENCODER_TARGET_RATE ts_ms=10044 bitrate_bps=9420675
+335) event=BWE_TARGET_RATE ts_ms=10098 bitrate_bps=9996693
+336) event=ENCODER_TARGET_RATE ts_ms=10098 bitrate_bps=9421461
+337) event=BWE_TARGET_RATE ts_ms=10146 bitrate_bps=9997454
+338) event=ENCODER_TARGET_RATE ts_ms=10146 bitrate_bps=9422230
+339) event=BWE_TARGET_RATE ts_ms=10193 bitrate_bps=9998208
+340) event=ENCODER_TARGET_RATE ts_ms=10193 bitrate_bps=9422784
+341) event=BWE_TARGET_RATE ts_ms=10247 bitrate_bps=9999068
+342) event=ENCODER_TARGET_RATE ts_ms=10247 bitrate_bps=9423708
+343) event=BWE_TARGET_RATE ts_ms=10295 bitrate_bps=9999830
+344) event=ENCODER_TARGET_RATE ts_ms=10295 bitrate_bps=9424486
+345) event=BWE_TARGET_RATE ts_ms=10350 bitrate_bps=10000691
+346) event=ENCODER_TARGET_RATE ts_ms=10350 bitrate_bps=9425363
+347) event=BWE_TARGET_RATE ts_ms=10398 bitrate_bps=10001456
+348) event=ENCODER_TARGET_RATE ts_ms=10398 bitrate_bps=9425488
+349) event=BWE_TARGET_RATE ts_ms=10451 bitrate_bps=10002300
+350) event=ENCODER_TARGET_RATE ts_ms=10451 bitrate_bps=9426284
+351) event=BWE_TARGET_RATE ts_ms=10500 bitrate_bps=10003070
+352) event=ENCODER_TARGET_RATE ts_ms=10500 bitrate_bps=9427174
+353) event=BWE_TARGET_RATE ts_ms=10553 bitrate_bps=10003922
+354) event=ENCODER_TARGET_RATE ts_ms=10553 bitrate_bps=9428042
+355) event=BWE_TARGET_RATE ts_ms=10601 bitrate_bps=10004679
+356) event=ENCODER_TARGET_RATE ts_ms=10601 bitrate_bps=9428759
+357) event=BWE_TARGET_RATE ts_ms=10650 bitrate_bps=10005449
+358) event=ENCODER_TARGET_RATE ts_ms=10650 bitrate_bps=9429513
+359) event=BWE_TARGET_RATE ts_ms=10703 bitrate_bps=10006305
+360) event=ENCODER_TARGET_RATE ts_ms=10703 bitrate_bps=9430689
+361) event=BWE_TARGET_RATE ts_ms=10757 bitrate_bps=10007162
+362) event=ENCODER_TARGET_RATE ts_ms=10757 bitrate_bps=9431322
+363) event=BWE_TARGET_RATE ts_ms=10806 bitrate_bps=10007928
+364) event=ENCODER_TARGET_RATE ts_ms=10806 bitrate_bps=9431232
+365) event=BWE_TARGET_RATE ts_ms=10853 bitrate_bps=10008682
+366) event=ENCODER_TARGET_RATE ts_ms=10853 bitrate_bps=9432178
+367) event=BWE_TARGET_RATE ts_ms=10907 bitrate_bps=10009535
+368) event=ENCODER_TARGET_RATE ts_ms=10907 bitrate_bps=9433207
+369) event=BWE_TARGET_RATE ts_ms=10956 bitrate_bps=10010312
+370) event=ENCODER_TARGET_RATE ts_ms=10956 bitrate_bps=9433888
+371) event=BWE_TARGET_RATE ts_ms=11010 bitrate_bps=10011165
+372) event=ENCODER_TARGET_RATE ts_ms=11010 bitrate_bps=9434213
+373) event=BWE_TARGET_RATE ts_ms=11057 bitrate_bps=10011920
+374) event=ENCODER_TARGET_RATE ts_ms=11057 bitrate_bps=9435152
+375) event=BWE_TARGET_RATE ts_ms=11112 bitrate_bps=10012785
+376) event=ENCODER_TARGET_RATE ts_ms=11112 bitrate_bps=9436161
+377) event=BWE_TARGET_RATE ts_ms=11159 bitrate_bps=10013538
+378) event=ENCODER_TARGET_RATE ts_ms=11159 bitrate_bps=9436826
+379) event=BWE_TARGET_RATE ts_ms=11213 bitrate_bps=10014401
+380) event=ENCODER_TARGET_RATE ts_ms=11213 bitrate_bps=9437481
+381) event=BWE_TARGET_RATE ts_ms=11262 bitrate_bps=10015166
+382) event=ENCODER_TARGET_RATE ts_ms=11262 bitrate_bps=9438214
+383) event=BWE_TARGET_RATE ts_ms=11316 bitrate_bps=10016026
+384) event=ENCODER_TARGET_RATE ts_ms=11316 bitrate_bps=9439202
+385) event=BWE_TARGET_RATE ts_ms=11363 bitrate_bps=10016784
+386) event=ENCODER_TARGET_RATE ts_ms=11363 bitrate_bps=9440064
+387) event=BWE_TARGET_RATE ts_ms=11417 bitrate_bps=10017640
+388) event=ENCODER_TARGET_RATE ts_ms=11417 bitrate_bps=9441000
+389) event=BWE_TARGET_RATE ts_ms=11465 bitrate_bps=10018401
+390) event=ENCODER_TARGET_RATE ts_ms=11465 bitrate_bps=9441593
+391) event=BWE_TARGET_RATE ts_ms=11519 bitrate_bps=10019264
+392) event=ENCODER_TARGET_RATE ts_ms=11519 bitrate_bps=9442424
+393) event=BWE_TARGET_RATE ts_ms=11567 bitrate_bps=10020020
+394) event=ENCODER_TARGET_RATE ts_ms=11567 bitrate_bps=9443244
+395) event=BWE_TARGET_RATE ts_ms=11616 bitrate_bps=10020791
+396) event=ENCODER_TARGET_RATE ts_ms=11616 bitrate_bps=9443543
+397) event=BWE_TARGET_RATE ts_ms=11669 bitrate_bps=10021643
+398) event=ENCODER_TARGET_RATE ts_ms=11669 bitrate_bps=9444395
+399) event=BWE_TARGET_RATE ts_ms=11717 bitrate_bps=10022406
+400) event=ENCODER_TARGET_RATE ts_ms=11717 bitrate_bps=9445054
+0) event=RTCP_RX_NONE ts_ms=-1

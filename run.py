@@ -37,10 +37,10 @@ if __name__ == "__main__":
     video_file = parser.parse_args().file
     
     trace_up = "/mnt/md3/xiangjie/Mahimahi-Test/traces/24mbps.t"
-    # trace_down = "/mnt/md3/xiangjie/ACE_evaluation/mahi_trace/rest-wifi_0.pitree-trace"
-    trace_down = "/mnt/md3/xiangjie/Mahimahi-Test/traces/24mbps.t"
+    trace_down = "/mnt/md3/xiangjie/ACE_evaluation/mahi_trace/rest-wifi_0.pitree-trace"
+    # trace_down = "/mnt/md3/xiangjie/Mahimahi-Test/traces/2mbps.t"
     
-    queue_size = 640
+    queue_size = 32
     # logsend = "log_send"
     # logrecv = "log_recv"
     recon_file = "recon/recon.yuv"
@@ -64,7 +64,7 @@ if __name__ == "__main__":
     cmd_sender = f"{bin_path}/peerconnection_localvideo --file {video_file} --width {w} --height {h} --fps {fps} --logname send --port 8989 2>logs/send_stderr.log "
     
 
-    cmd_receiver = f"mm-link {trace_up} {trace_down} --downlink-log=logs/mah.log --downlink-queue=droptail --downlink-queue-args=packets={queue_size} --link-config=/home/xiangjie/sparkrtc/profix/good.conf"
+    cmd_receiver = f"mm-link {trace_up} {trace_down} --downlink-log=logs/mah.log --downlink-queue=droptail --downlink-queue-args=packets={queue_size} --link-config=/home/xiangjie/sparkrtc/profix/good.conf --uplink-config=/home/xiangjie/sparkrtc/profix/loss1s.conf"
     # cmd_receiver = "mm-lo dss downlink 0.1"
     # cmd_receiver = "mm-delay 1000"
     rec_process = start_process(cmd_receiver, 'logs/receiver_process_debug.log')

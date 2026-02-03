@@ -1,0 +1,24 @@
+[STALL_HEADER]
+codec=H264 resolution=1920x1080 fps_nominal=24 rtx_enabled=1 fec_enabled=0 time_base_ms=2373411031
+stall_rtp_ts=4042490904 stall_gap_ms=130 frame_count_in_window=4
+[WINDOW_SUMMARY]
+max_frame_e2e_ms=185 loss_packets=0 nack_sent=0 rtx_recv=0 fec_recv=0
+p50_one_way_ms=159 p95_one_way_ms=159
+p95_send_gap_ms=123 p95_net_gap_ms=176 p95_recv_gap_ms=12 p95_dec_gap_ms=7
+[FRAME_DIGEST]
+1) rtp_ts=4042487664 frame_type=delta frame_size_bytes=7582 packets_expected=9 capture_ms=0 enc_start_ms=56 enc_end_ms=62 first_send_ms=63 last_send_ms=80 first_recv_ms=222 last_recv_ms=239 deliver_to_decoder_ms=240 decode_end_ms=247 decode_time_ms=7 packets_received=9 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+2) rtp_ts=4042489284 frame_type=delta frame_size_bytes=1995 packets_expected=2 capture_ms=18 enc_start_ms=70 enc_end_ms=75 first_send_ms=83 last_send_ms=83 first_recv_ms=241 last_recv_ms=241 deliver_to_decoder_ms=253 decode_end_ms=257 decode_time_ms=4 packets_received=2 packets_lost=0 packets_recovered_rtx=0 packets_recovered_fec=0
+3) rtp_ts=4042490904 frame_type=delta frame_size_bytes=2543 packets_expected=3 capture_ms=36 enc_start_ms=88 enc_end_ms=91 first_send_ms=214 last_send_ms=214 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=3 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+4) rtp_ts=4042492524 frame_type=delta frame_size_bytes=1571 packets_expected=2 capture_ms=54 enc_start_ms=106 enc_end_ms=109 first_send_ms=214 last_send_ms=214 first_recv_ms=-1 last_recv_ms=-1 deliver_to_decoder_ms=-1 decode_end_ms=-1 decode_time_ms=2 packets_received=-1 packets_lost=-1 packets_recovered_rtx=0 packets_recovered_fec=0
+[PACKET_DIGEST]
+12) seq=16729 rtp_ts=4042490904 send_ms=214 recv_ms=-1 size_bytes=944 kind=MEDIA
+13) seq=16730 rtp_ts=4042490904 send_ms=214 recv_ms=-1 size_bytes=1090 kind=MEDIA
+14) seq=16731 rtp_ts=4042490904 send_ms=214 recv_ms=-1 size_bytes=587 kind=MEDIA
+15) seq=16732 rtp_ts=4042492524 send_ms=214 recv_ms=-1 size_bytes=939 kind=MEDIA
+16) seq=16733 rtp_ts=4042492524 send_ms=214 recv_ms=-1 size_bytes=681 kind=MEDIA
+[CONTROL_DIGEST]
+1) event=BWE_TARGET_RATE ts_ms=57 bitrate_bps=300000
+2) event=ENCODER_TARGET_RATE ts_ms=57 bitrate_bps=282640
+3) event=BWE_TARGET_RATE ts_ms=215 bitrate_bps=5989333
+4) event=ENCODER_TARGET_RATE ts_ms=215 bitrate_bps=5647733
+0) event=RTCP_RX_NONE ts_ms=-1

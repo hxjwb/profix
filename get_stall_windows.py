@@ -9,11 +9,24 @@ BLOCK_SECTIONS = {
     "[STALL_HEADER]",
     "[WINDOW_SUMMARY]",
     "[FRAME_DIGEST]",
+    "[TIMELINE_DIGEST]",
     "[PACKET_DIGEST]",
-    "[REPAIR_DIGEST]",
+    "[CONTROL_DIGEST]",
 }
 
 INDEX_LINE_RE = re.compile(r"^\s*\d+\)\s+")
+KEY_VALUE_LINE_RE = re.compile(
+    r"^[A-Za-z_][A-Za-z0-9_]*=[^ ]+(?:\s+[A-Za-z_][A-Za-z0-9_]*=[^ ]+)*$"
+)
+LABEL_LINE_RE = re.compile(r"^[A-Za-z0-9_ ()]+:$")
+TIME_KV_LINE_RE = re.compile(r"^\d+:\s+")
+TIME_RANGE_LINE_RE = re.compile(r"^\d+(?:-\d+)?ms\b")
+NUMERIC_ROW_RE = re.compile(r"^-?\d+(?:\s+-?\d+)*$")
+DIGEST_HEADER_RE = re.compile(r"^[a-z0-9_]+(?:\s+[a-z0-9_]+)+$")
+TIMELINE_ROW_RE = re.compile(
+    r"^\d+\s+rtpts=\d+\s+gaps=\([-\d\s]+\)\s+stall=(True|False)\s+prev_gap=-?\d+$"
+)
+ENCODER_OUTLIER_RE = re.compile(r"^ENCODER_FRAME_SIZE_OUTLIERS\s+over=.+\s+under=.+$")
 
 
 def is_block_line(line: str) -> bool:
@@ -24,8 +37,24 @@ def is_block_line(line: str) -> bool:
         return True
     if INDEX_LINE_RE.match(stripped):
         return True
-    if "=" in stripped:
+    if LABEL_LINE_RE.match(stripped):
+        return True
+    if TIME_KV_LINE_RE.match(stripped):
+        return True
+    if TIME_RANGE_LINE_RE.match(stripped):
+        return True
+    if NUMERIC_ROW_RE.match(stripped):
+        return True
+    if DIGEST_HEADER_RE.match(stripped):
+        return True
+    if TIMELINE_ROW_RE.match(stripped):
+        return True
+    if ENCODER_OUTLIER_RE.match(stripped):
+        return True
+    if KEY_VALUE_LINE_RE.match(stripped):
         # key=value lines used by the block sections
+        return True
+    if stripped.lower() == "none":
         return True
     return False
 
@@ -34,8 +63,6 @@ def extract_blocks(lines):
     blocks = []
     current = []
     in_block = False
-    saw_repair_header = False
-
     for line in lines:
         # Strip log prefixes like "[time][pid] (file:line): "
         stripped = line.strip()
@@ -46,7 +73,6 @@ def extract_blocks(lines):
                 blocks.append(current)
                 current = []
             in_block = True
-            saw_repair_header = False
             current.append(stripped)
             continue
 
@@ -54,22 +80,12 @@ def extract_blocks(lines):
             continue
 
         if stripped in BLOCK_SECTIONS:
-            if stripped == "[REPAIR_DIGEST]":
-                saw_repair_header = True
             current.append(stripped)
             continue
 
         if is_block_line(stripped):
             current.append(stripped)
             continue
-
-        # End block once we passed repair section and hit non-block line.
-        if saw_repair_header:
-            if current:
-                blocks.append(current)
-            current = []
-            in_block = False
-            saw_repair_header = False
 
     if current:
         blocks.append(current)

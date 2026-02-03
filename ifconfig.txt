@@ -1,6 +1,6 @@
 ingress: flags=81<UP,POINTOPOINT,RUNNING>  mtu 1500
         inet 100.64.0.2  netmask 255.255.255.255  destination 100.64.0.1
-        inet6 fe80::baa8:b9f2:48f4:f336  prefixlen 64  scopeid 0x20<link>
+        inet6 fe80::7250:71c7:1946:4014  prefixlen 64  scopeid 0x20<link>
         unspec 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00  txqueuelen 500  (UNSPEC)
         RX packets 0  bytes 0 (0.0 B)
         RX errors 0  dropped 0  overruns 0  frame 0
