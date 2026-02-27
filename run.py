@@ -1,40 +1,93 @@
 
 bin_path = "/home/xiangjie/sparkrtc/out/t"
 # video_file = "/home/xiangjie/Mahimahi-Test/video/gta6_30_coded.yuv"
-w,h = 1920, 1080
+w, h = 1920, 1080
 fps = 60
 # recon_file = "res/recon.yuv"
-duration =  10 # seconds
+duration = 120  # seconds
 
 
 import subprocess
 import os
 import time
 
-def start_process(cmd, error_log_file=None, std_log_file=None):
+def start_process(cmd, error_log_file=None, stdin_pipe=False):
+    stdin = subprocess.PIPE if stdin_pipe else None
     if error_log_file:
-        with open(error_log_file, 'w') as f:
-            return subprocess.Popen(cmd, shell=True,stdin=subprocess.PIPE, stderr=f, preexec_fn=os.setsid)
-    else:
-        return subprocess.Popen(cmd, shell=True,preexec_fn=os.setsid)
+        with open(error_log_file, "w") as f:
+            return subprocess.Popen(
+                cmd,
+                shell=True,
+                stdin=stdin,
+                stderr=f,
+                preexec_fn=os.setsid,
+            )
+    return subprocess.Popen(cmd, shell=True, stdin=stdin, preexec_fn=os.setsid)
 
 def kill_process(process):
     import signal
-    process.terminate() 
-    process.wait()
-    os.killpg(process.pid,signal.SIGTERM)
+
+    if process is None:
+        return
+    try:
+        if process.poll() is not None:
+            return
+        # Prefer killing the whole process group (run under setsid).
+        os.killpg(process.pid, signal.SIGTERM)
+        try:
+            process.wait(timeout=5)
+        except subprocess.TimeoutExpired:
+            os.killpg(process.pid, signal.SIGKILL)
+            process.wait(timeout=5)
+    except ProcessLookupError:
+        return
 
 # queue_size = 1
 if __name__ == "__main__":
     
     
-    import json 
     import argparse
-    import os
-    os.system("sudo sysctl -w net.ipv4.ip_forward=1") # required by mm-link
+    import json
+    from pathlib import Path
+
+    def enable_ip_forward():
+        # Required by mm-link. Try without sudo first; then non-interactive sudo.
+        cmd = ["sysctl", "-w", "net.ipv4.ip_forward=1"]
+        try:
+            subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            return True
+        except Exception:
+            pass
+        try:
+            subprocess.run(
+                ["sudo", "-n"] + cmd,
+                check=True,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+            )
+            return True
+        except Exception:
+            return False
+
+    if not enable_ip_forward():
+        print("WARNING: failed to enable net.ipv4.ip_forward=1 (mm-link may fail).")
+
     parser = argparse.ArgumentParser()
-    parser.add_argument('--file', type=str, default="config.json")
-    video_file = parser.parse_args().file
+    parser.add_argument("--file", type=str, default="config.json", help="Input file for sender localvideo.")
+    parser.add_argument("--width", type=int, default=w)
+    parser.add_argument("--height", type=int, default=h)
+    parser.add_argument("--fps", type=int, default=fps)
+    parser.add_argument("--duration", type=int, default=duration, help="Run duration in seconds.")
+    parser.add_argument("--logdir", type=str, default="logs", help="Directory to write logs into.")
+    args = parser.parse_args()
+
+    video_file = args.file
+    w = int(args.width)
+    h = int(args.height)
+    fps = int(args.fps)
+    duration = int(args.duration)
+    logdir = Path(args.logdir)
+    logdir.mkdir(parents=True, exist_ok=True)
     
     trace_up = "/mnt/md3/xiangjie/Mahimahi-Test/traces/24mbps.t"
     trace_down = "/mnt/md3/xiangjie/ACE_evaluation/mahi_trace/rest-wifi_0.pitree-trace"
@@ -43,16 +96,22 @@ if __name__ == "__main__":
     queue_size = 32
     # logsend = "log_send"
     # logrecv = "log_recv"
-    recon_file = "recon/recon.yuv"
+    recon_dir = logdir / "recon"
+    recon_dir.mkdir(parents=True, exist_ok=True)
+    recon_file = str(recon_dir / "recon.yuv")
     
     
     
     # end process that occupies the port 8989
     
-    # delete logs/mah.log
-    os.system("rm -f logs/mah.log")
+    # delete mah log
+    mah_log = str(logdir / "mah.log")
+    try:
+        os.remove(mah_log)
+    except FileNotFoundError:
+        pass
     
-    os.system("fuser -k 8989/tcp")
+    subprocess.run(["fuser", "-k", "8989/tcp"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
     # Start the server
     server_cmd = os.path.join(bin_path, 'peerconnection_server --port 8989')
@@ -61,15 +120,24 @@ if __name__ == "__main__":
     time.sleep(1)
     
     # Start the clients
-    cmd_sender = f"{bin_path}/peerconnection_localvideo --file {video_file} --width {w} --height {h} --fps {fps} --logname send --port 8989 2>logs/send_stderr.log "
+    cmd_sender = (
+        f"{bin_path}/peerconnection_localvideo --file {video_file} "
+        f"--width {w} --height {h} --fps {fps} --logname send --port 8989 "
+        f"2>{str(logdir / 'send_stderr.log')} "
+    )
     
 
-    cmd_receiver = f"mm-link {trace_up} {trace_down} --downlink-log=logs/mah.log --downlink-queue=droptail --downlink-queue-args=packets={queue_size} --link-config=/home/xiangjie/sparkrtc/profix/good.conf --uplink-config=/home/xiangjie/sparkrtc/profix/loss1s.conf"
+    cmd_receiver = (
+        f"mm-link {trace_up} {trace_down} "
+        f"--downlink-log={mah_log} "
+        f"--downlink-queue=droptail --downlink-queue-args=packets={queue_size} "
+        f"--link-config=/home/xiangjie/sparkrtc/profix/good.conf "
+    )  # "--uplink-config=/home/xiangjie/sparkrtc/profix/loss1s.conf"
     # cmd_receiver = "mm-lo dss downlink 0.1"
     # cmd_receiver = "mm-delay 1000"
-    rec_process = start_process(cmd_receiver, 'logs/receiver_process_debug.log')
+    rec_process = start_process(cmd_receiver, str(logdir / "receiver_process_debug.log"), stdin_pipe=True)
     
-    input_line = f"ifconfig > ifconfig.txt\n" 
+    input_line = f"ifconfig > {str(logdir / 'ifconfig.txt')}\n"
     rec_process.stdin.write(input_line.encode())
     rec_process.stdin.flush()
     
@@ -79,7 +147,11 @@ if __name__ == "__main__":
     #     for line in lines:
     #         if "inet" in line and "
     
-    input_line = f"{bin_path}/peerconnection_localvideo --recon {recon_file} --server 100.64.0.1 --logname recv --port 8989 2> logs/recv_stderr.log &\n" # 
+    input_line = (
+        f"{bin_path}/peerconnection_localvideo --recon {recon_file} "
+        f"--server 100.64.0.1 --logname recv --port 8989 "
+        f"2>{str(logdir / 'recv_stderr.log')} &\n"
+    )
     print(input_line)
     rec_process.stdin.write(input_line.encode())
     rec_process.stdin.flush()
@@ -88,7 +160,7 @@ if __name__ == "__main__":
 
     # # receiver first, wait for 200ms
     time.sleep(1)
-    sen_process = start_process(cmd_sender, 'logs/sender_process_debug.log')
+    sen_process = start_process(cmd_sender, str(logdir / "sender_process_debug.log"))
 
     time.sleep(3)
     

@@ -1,3 +1,0 @@
-label,bitrate_kbps_mean_mean,bitrate_kbps_mean_std,bitrate_kbps_p50_mean,bitrate_kbps_p50_std,bitrate_kbps_p95_mean,bitrate_kbps_p95_std,frames_matched_mean,latency_mean_ms_mean,latency_p50_ms_mean,latency_p50_ms_std,latency_p95_ms_mean,latency_p95_ms_std,latency_p99_ms_mean,runs,stall_count_mean,stall_count_std,stall_duration_ms_mean,stall_duration_ms_std,stall_rate_mean,stall_rate_std,total_duration_ms_mean
-baseline,1547.0650778383738,0.0,1502.737,0.0,1917.163,0.0,1167,1440.617823479006,1482,0.0,1663.0,0.0,1777.6999999999996,1,4,0.0,581,0.0,0.026996886761767577,0.0,21521
-repro,366.1022194444444,0.0,362.221,0.0,402.06669999999997,0.0,1020,1309.9401960784314,1289.5,0.0,1483.1999999999998,0.0,1752.769999999999,1,3,0.0,2302,0.0,0.11315375540699961,0.0,20344

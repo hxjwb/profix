@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and outputs
+logs/
+*.log
+recv_0
+send_0
+
+# Analysis outputs
+analysis/
+archive/
+cases/
+
+# Generated/binary
+*.pdf
+*.png
+*.yuv
+*.csv
+
+# Local configs
+good.conf
+loss1s.conf
+ifconfig.txt
+
+# Stall window outputs
+stall_window/*.txt
+stall_window/*.png
+
+# Recon outputs
+recon/
